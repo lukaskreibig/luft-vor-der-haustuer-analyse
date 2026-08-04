@@ -1,0 +1,564 @@
+Messstelle,Ort,lat,lon,NO₂ 2025,Bewertung,Standort
+München/Landshuter Allee,München,48.1496,11.5365,38.0,über EU-Grenzwert ab 2030,verkehrsnah
+Ludwigsburg Schlossstraße,Ludwigsburg,48.8982,9.1937,37.0,über EU-Grenzwert ab 2030,verkehrsnah
+Berlin Spandauer Damm,Berlin,52.5183,13.2818,36.0,über EU-Grenzwert ab 2030,verkehrsnah
+Pforzheim Luisenstraße,Pforzheim,48.8937,8.6962,36.0,über EU-Grenzwert ab 2030,verkehrsnah
+Dortmund Bornstraße,Dortmund,51.5262,7.4711,36.0,über EU-Grenzwert ab 2030,verkehrsnah
+Frankfurt Hochstraße,Frankfurt am Main,50.1156,8.6735,35.0,über EU-Grenzwert ab 2030,verkehrsnah
+Stuttgart Am Neckartor,Stuttgart,48.7881,9.1910,34.0,über EU-Grenzwert ab 2030,verkehrsnah
+Limburg Schiede I,Limburg,50.3862,8.0596,34.0,über EU-Grenzwert ab 2030,verkehrsnah
+Essen Kruppstraße 117,Essen,51.4458,6.9943,34.0,über EU-Grenzwert ab 2030,verkehrsnah
+Hamburg Habichtstraße,Hamburg,53.5923,10.0539,33.0,über EU-Grenzwert ab 2030,verkehrsnah
+Pforzheim St.-Georgen-Steige,Pforzheim,48.8870,8.7056,33.0,über EU-Grenzwert ab 2030,verkehrsnah
+Darmstadt Hügelstraße I,Darmstadt,49.8694,8.6532,32.0,über EU-Grenzwert ab 2030,verkehrsnah
+Frankfurt Am Erlenbruch II,Frankfurt am Main,50.1314,8.7386,32.0,über EU-Grenzwert ab 2030,verkehrsnah
+Düsseldorf Corneliusstraße,Düsseldorf,51.2132,6.7825,32.0,über EU-Grenzwert ab 2030,verkehrsnah
+Dortmund Brackeler Straße,Dortmund,51.5235,7.4836,32.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Parcusstraße,Mainz,50.0010,8.2611,32.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Rheinstraße 24,Mainz,49.9980,8.2791,32.0,über EU-Grenzwert ab 2030,verkehrsnah
+Düsseldorf Südring 51,Düsseldorf,51.2002,6.7713,32.0,über EU-Grenzwert ab 2030,verkehrsnah
+Dortmund Bärenbruch,Dortmund,51.5219,7.3717,32.0,über EU-Grenzwert ab 2030,verkehrsnah
+Ludwigsburg Friedrichstraße,Ludwigsburg,48.8892,9.1900,31.0,über EU-Grenzwert ab 2030,verkehrsnah
+Offenbach Untere Grenzstraße I,Offenbach,50.1014,8.7847,31.0,über EU-Grenzwert ab 2030,verkehrsnah
+Hannover Friedrich-Ebert-Straße,Hannover,52.3476,9.7190,31.0,über EU-Grenzwert ab 2030,verkehrsnah
+Oberhausen Mülheimer Straße 117,Oberhausen,51.4749,6.8636,31.0,über EU-Grenzwert ab 2030,verkehrsnah
+Wuppertal Gathe,Wuppertal,51.2607,7.1474,31.0,über EU-Grenzwert ab 2030,verkehrsnah
+Essen-Frohnhausen,Essen,51.4433,6.9761,31.0,über EU-Grenzwert ab 2030,verkehrsnah
+Düsseldorf-Bilk,Düsseldorf,51.2025,6.7764,31.0,über EU-Grenzwert ab 2030,verkehrsnah
+Hagen Märkischer Ring 85,Hagen,51.3604,7.4773,31.0,über EU-Grenzwert ab 2030,verkehrsnah
+Kiel-Theodor-Heuss-Ring,Kiel,54.3042,10.1224,31.0,über EU-Grenzwert ab 2030,verkehrsnah
+Dortmund Borsigstraße 53,Dortmund,51.5241,7.4796,31.0,über EU-Grenzwert ab 2030,verkehrsnah
+Stuttgart Talstraße,Stuttgart,48.7836,9.2118,31.0,über EU-Grenzwert ab 2030,verkehrsnah
+Düsseldorf Herzogstraße 37,Düsseldorf,51.2156,6.7801,31.0,über EU-Grenzwert ab 2030,verkehrsnah
+Essen Altenessener Straße 255,Essen,51.4856,7.0093,31.0,über EU-Grenzwert ab 2030,verkehrsnah
+Düsseldorf Merowingerstraße,Düsseldorf,51.2026,6.7763,31.0,über EU-Grenzwert ab 2030,verkehrsnah
+Berlin Sonnenallee,Berlin,52.4842,13.4346,30.0,über EU-Grenzwert ab 2030,verkehrsnah
+Limburg Schiede,Limburg,50.3864,8.0599,30.0,über EU-Grenzwert ab 2030,verkehrsnah
+Hamburg Kieler Straße,Hamburg,53.5644,9.9446,30.0,über EU-Grenzwert ab 2030,verkehrsnah
+Oberhausen Mülheimer Straße 116,Oberhausen,51.4750,6.8640,30.0,über EU-Grenzwert ab 2030,verkehrsnah
+Ludwigshafen-Heinigstr./Dörrhorststr.,Ludwigshafen,49.4798,8.4423,30.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Bahnhofstr.,Mainz,50.0007,8.2629,30.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Rheinallee (Stadtbibliothek),Mainz,50.0085,8.2696,30.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Rheinstr. (Rheingoldhalle),Mainz,50.0021,8.2753,30.0,über EU-Grenzwert ab 2030,verkehrsnah
+Dortmund Mallinckrodtstraße 192,Dortmund,51.5240,7.4556,30.0,über EU-Grenzwert ab 2030,verkehrsnah
+Berlin Herrmannstraße,Berlin,52.4657,13.4322,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Berlin Landsberger Allee,Berlin,52.5232,13.4351,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Stuttgart Hohenheimer Straße,Stuttgart,48.7687,9.1845,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Offenbach Mainstraße,Offenbach,50.1071,8.7728,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Frankfurt Battonnstraße,Frankfurt am Main,50.1124,8.6872,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Frankfurt Am Erlenbruch I,Frankfurt am Main,50.1304,8.7307,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Hamburg Stresemannstraße,Hamburg,53.5606,9.9572,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Hannover Marienstraße,Hannover,52.3700,9.7544,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Essen Gladbecker Straße,Essen,51.4779,7.0053,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Köln Justinianstraße,Köln,50.9383,6.9779,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Gelsenkirchen Kurt-Schumacher-Straße,Gelsenkirchen,51.5279,7.0846,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Köln Clevischer Ring,Köln,50.9628,7.0046,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Neuss Krefelder Straße,Neuss,51.2024,6.6850,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Düsseldorf Ludenberger Straße,Düsseldorf,51.2408,6.8332,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Düsseldorf Bernburger Straße,Düsseldorf,51.2002,6.8364,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Kaiserstr./Rheinallee,Mainz,50.0090,8.2681,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Rheinallee (LfU),Mainz,50.0143,8.2570,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Rheinstr. (Stadtmauer),Mainz,49.9980,8.2777,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Berlin Mehringdamm,Berlin,52.4922,13.3871,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Frankfurt Kasinostraße,Frankfurt am Main,50.1028,8.5497,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Düsseldorf Uerdinger Straße 108,Düsseldorf,51.2524,6.7693,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+Passau/Angerstr.,Passau,48.5766,13.4694,29.0,über EU-Grenzwert ab 2030,verkehrsnah
+"Frankfurt (Oder), Leipziger Str.",Frankfurt (Oder),52.3373,14.5386,28.0,über EU-Grenzwert ab 2030,verkehrsnah
+Berlin Herrmannplatz,Berlin,52.4874,13.4247,28.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mannheim Friedrichsring,Mannheim,49.4926,8.4720,28.0,über EU-Grenzwert ab 2030,verkehrsnah
+Hamburg Max-Brauer-Allee II (Straße),Hamburg,53.5557,9.9430,28.0,über EU-Grenzwert ab 2030,verkehrsnah
+Hannover Verkehr,Hannover,52.3595,9.7155,28.0,über EU-Grenzwert ab 2030,verkehrsnah
+Osnabrück-Verkehr,Osnabrück,52.2703,8.0415,28.0,über EU-Grenzwert ab 2030,verkehrsnah
+Hameln-Verkehr,Hameln,52.1040,9.3670,28.0,über EU-Grenzwert ab 2030,verkehrsnah
+Oldenburg Heiligengeistwall,Oldenburg,53.1428,8.2121,28.0,über EU-Grenzwert ab 2030,verkehrsnah
+Hagen Graf-von-Galen-Ring,Hagen,51.3628,7.4636,28.0,über EU-Grenzwert ab 2030,verkehrsnah
+Köln Neumarkt,Köln,50.9356,6.9479,28.0,über EU-Grenzwert ab 2030,verkehrsnah
+Aachen-Haaren,Aachen,50.7944,6.1231,28.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Rheinstr. (DB Cargo),Mainz,49.9934,8.2820,28.0,über EU-Grenzwert ab 2030,verkehrsnah
+Dortmund Ruhrallee 61,Dortmund,51.5044,7.4671,28.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Rheinstr./Dagobertstr.,Mainz,49.9956,8.2795,28.0,über EU-Grenzwert ab 2030,verkehrsnah
+Duisburg Duisburger Straße 66,Duisburg,51.4396,6.7078,28.0,über EU-Grenzwert ab 2030,verkehrsnah
+Stuttgart Hauptstätter Straße,Stuttgart,48.7662,9.1709,28.0,über EU-Grenzwert ab 2030,verkehrsnah
+Stuttgart Arnulf-Klett-Platz,Stuttgart,48.7831,9.1807,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Reutlingen Lederstraße-Ost,Reutlingen,48.4893,9.2108,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Heilbronn Weinsberger Straße-Ost,Heilbronn,49.1460,9.2259,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Augsburg/Karlstraße,Augsburg,48.3702,10.8962,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Wiesbaden Ringkirche,Wiesbaden,50.0772,8.2303,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Frankfurt Friedberger Landstraße,Frankfurt,50.1246,8.6919,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Limburg Frankfurter Straße,Limburg,50.3831,8.0704,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Darmstadt Heinrichstraße II,Darmstadt,49.8654,8.6484,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Hildesheim Verkehr,Hildesheim,52.1508,9.9502,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Osnabrück Neuer Graben,Osnabrück,52.2722,8.0470,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Essen Alfredstraße 9/11,Essen,51.4402,7.0043,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Aachen Adalbertsteinweg,Aachen,50.7747,6.0973,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mülheim Aktienstraße,Mülheim,51.4411,6.8960,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Köln Turiner Straße,Köln,50.9473,6.9576,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Krefeld Oranierring,Krefeld,51.3404,6.5540,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Essen Krayer Straße 213,Essen,51.4656,7.0803,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Neuss Batteriestraße,Neuss,51.2008,6.6935,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Bochum Herner Straße 385,Bochum,51.5112,7.2104,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Köln Hauptstraße,Köln,50.8837,7.0557,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Köln Luxemburger Straße,Köln,50.9202,6.9325,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Leverkusen Gustav-Heinemann-Straße,Leverkusen,51.0315,7.0109,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Düsseldorf Burgunderstraße,Düsseldorf,51.2274,6.6986,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Herne Recklinghauser Straße 4/6,Herne,51.5430,7.1502,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Düsseldorf Kaiserstraße 31,Düsseldorf,51.2333,6.7789,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Ludwigshafen-Heinigstraße,Ludwigshafen,49.4785,8.4439,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Oberhausen Duisburger Straße,Oberhausen,51.4784,6.8425,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Köln Subbelrather Straße 262,Köln,50.9546,6.9183,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Bremen-Nordstraße,Bremen,53.0994,8.7756,27.0,über EU-Grenzwert ab 2030,verkehrsnah
+Berlin Mariendorfer Damm 148,Berlin,52.4381,13.3877,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mühlacker Stuttgarter Straße,Mühlacker,48.9467,8.8443,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Nürnberg/Bahnhof,Nürnberg,49.4459,11.0884,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Nürnberg/Von-der-Tann-Straße,Nürnberg,49.4405,11.0361,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Bremen-Dobben,Bremen,53.0787,8.8252,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Frankfurt-Höchst,Frankfurt,50.1018,8.5425,26.0,über EU-Grenzwert ab 2030,Hintergrund
+Gießen Westanlage,Gießen,50.5841,8.6686,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Wiesbaden Schiersteiner Straße,Wiesbaden,50.0721,8.2289,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Offenbach Untere Grenzstraße,Offenbach,50.1015,8.7849,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Bensheim Nibelungenstraße,Bensheim,49.6827,8.6231,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Paderborn Friedrichstraße 29,Paderborn,51.7188,8.7471,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Eschweiler Indestraße,Eschweiler,50.8206,6.2642,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Duisburg-Bruckhausen,Duisburg,51.4855,6.7354,26.0,über EU-Grenzwert ab 2030,industrienah
+Lüdenscheid Lennestraße,Lüdenscheid,51.2276,7.6431,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Duisburg Friedrich-Wilhelm-Straße 25,Duisburg,51.4315,6.7640,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Koblenz-Hohenfelder Straße,Koblenz,50.3594,7.5922,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Rendsburg-Materialhofstraße,Rendsburg,54.3012,9.6683,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Neubrunnenplatz,Mainz,50.0018,8.2657,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Köln Hahnenstraße 45,Köln,50.9358,6.9421,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Köln Luxemburger Straße 78,Köln,50.9256,6.9377,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Hagen Eckeseyer Str. 7,Hagen,51.3651,7.4625,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Dortmund Märkische Straße 57,Dortmund,51.5056,7.4741,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Marburg Bahnhofstraße,Marburg,50.8173,8.7713,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Duisburg Karl-Jarres-Straße 69,Duisburg,51.4191,6.7583,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+"Hannover Friedrich-Ebert-Straße 37/39, wohngebäudenah",Hannover,52.3485,9.7194,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Berlin Silbersteinstraße 5,Berlin,52.4675,13.4412,26.0,über EU-Grenzwert ab 2030,verkehrsnah
+Berlin Leipziger Straße 32,Berlin,52.5104,13.3913,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Berlin Hauptstraße,Berlin,52.4813,13.3474,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Freiburg Schwarzwaldstraße,Freiburg,47.9882,7.8599,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Tübingen Mühlstraße,Tübingen,48.5202,9.0580,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+München/Stachus,München,48.1373,11.5649,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Regensburg/Rathaus,Regensburg,49.0152,12.1016,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Kassel Fünffensterstraße,Kassel,51.3121,9.4911,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Fulda Petersberger Straße,Fulda,50.5500,9.6849,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Limburg Schiede II,Limburg,50.3876,8.0591,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Rüsselsheim Rugby-Ring,Rüsselsheim,49.9956,8.4244,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Duisburg Kardinal-Galen-Straße,Duisburg,51.4377,6.7719,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Paderborn Bahnhofstraße,Paderborn,51.7146,8.7441,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Neuss Friedrichstraße 29,Neuss,51.1940,6.6925,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Bonn Reuterstraße,Bonn,50.7226,7.0971,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Dortmund B1 Rheinlanddamm,Dortmund,51.5006,7.4810,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Overath Hauptstraße 55,Overath,50.9328,7.2858,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Köln-Weiden,Köln,50.9381,6.8353,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Düsseldorf Südring,Düsseldorf,51.2005,6.7614,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Duisburg Meiderich Bahnhofstraße,Duisburg,51.4668,6.7813,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Rheinallee,Mainz,50.0099,8.2658,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Große Langgasse,Mainz,49.9991,8.2689,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Dresden-Bergstr.,Dresden,51.0263,13.7316,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mühlhausen Petristeinweg,Mühlhausen,51.2102,10.4496,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Koblenz-Bahnhofstr.,Koblenz,50.3537,7.5911,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Koblenz-Hohenzollernstr.,Koblenz,50.3521,7.5930,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Ludwigshafen-Kaiser-Wilhelmstr.,Ludwigshafen,49.4787,8.4443,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Rheinallee/Parkh.,Mainz,50.0086,8.2698,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Bochum Dorstener Straße 229,Bochum,51.4945,7.1906,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+Bielefeld Stapenhorststraße 14,Bielefeld,52.0235,8.5246,25.0,über EU-Grenzwert ab 2030,verkehrsnah
+"Potsdam, Großbeerenstr.",Potsdam-Babelsberg,52.3890,13.0943,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Berlin Frankfurter Allee,Berlin,52.5141,13.4699,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Essen Brückstraße,Essen,51.3881,7.0012,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Essen Hombrucher Straße 21,Essen,51.4574,7.0472,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Dortmund B1 Westfalendamm,Dortmund,51.5040,7.5025,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Aachen Wilhelmstraße,Aachen,50.7731,6.0958,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Recklinghausen Bochumer Straße,Recklinghausen,51.5772,7.2133,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Paderborn-Schloss Neuhaus,Paderborn,51.7437,8.7118,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Essen Abteistraße,Essen,51.3877,7.0020,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Kiel-Bahnhofstr. Verk.,Kiel,54.3047,10.1352,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Norderstedt,Norderstedt,53.6820,9.9973,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Halle/Paracelsusstr.,Halle/Saale,51.4948,11.9813,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Gera Theaterstr. PS,Gera,50.8839,12.0749,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Ludwigshafen-Heinigstr./Wredestr.,Ludwigshafen,49.4781,8.4447,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Boppstr.,Mainz,50.0043,8.2602,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Große Bleiche,Mainz,50.0027,8.2672,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Große Bleiche (Landtag),Mainz,50.0060,8.2710,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Windmühlenstr.,Mainz,49.9950,8.2749,24.0,über EU-Grenzwert ab 2030,Hintergrund
+Mainz-Schillerstr.,Mainz,49.9999,8.2652,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Berlin Leipziger Straße (MC),Berlin,52.5098,13.3824,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Bochum Herner Straße 226,Bochum,51.5001,7.2120,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Magdeburg City-Tunnel,Magdeburg,52.1312,11.6306,24.0,über EU-Grenzwert ab 2030,verkehrsnah
+Karlsruhe Reinhold-Frank-Straße,Karlsruhe,49.0080,8.3872,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Darmstadt Hügelstraße,Darmstadt,49.8695,8.6537,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Marburg Universitätsstraße I,Marburg,50.8071,8.7700,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Hamburg Altona Elbhang,Hamburg,53.5453,9.9448,23.0,über EU-Grenzwert ab 2030,Hintergrund
+Hamburg Hafen,Hamburg,53.5292,9.9816,23.0,über EU-Grenzwert ab 2030,Hintergrund
+Essen-Ost Steeler Straße,Essen,51.4512,7.0305,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mönchengladbach Aachener Straße 426/428,Mönchengladbach,51.1824,6.4100,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Köln Lindweilerweg 144,Köln,50.9952,6.8995,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Bochum Dorstener Straße,Bochum,51.4916,7.1975,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Trier Kaiserstraße,Trier,49.7501,6.6370,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Itzehoe Lindenstr.,Itzehoe,53.9280,9.5118,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Elmshorn-Holstenstraße,Elmshorn,53.7545,9.6568,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Leipzig-Mitte,Leipzig,51.3442,12.3772,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Magdeburg Schleinufer,Magdeburg,52.1208,11.6327,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Koblenz-Peter-Altmeier-Ufer,Koblenz,50.3627,7.5984,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Bauhofstr. (FM),Mainz,50.0074,8.2674,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Koblenz-Charlottenstr.,Koblenz,50.3605,7.6121,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Hagen Bergischer Ring 32,Hagen,51.3548,7.4738,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Bielefeld Kreuzstraße 7,Bielefeld,52.0161,8.5306,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Köln Aachener Straße 491,Düsseldorf,50.9370,6.9017,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Limburg Grabenstraße,Limburg,50.3872,8.0638,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Bielefeld-Mitte,Duisburg,52.0242,8.5342,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Neumünster-Feldstraße,Neumünster,54.0712,9.9987,23.0,über EU-Grenzwert ab 2030,verkehrsnah
+Marburg Universitätsstraße,Marburg,50.8072,8.7705,22.0,über EU-Grenzwert ab 2030,verkehrsnah
+Hamburg Veddel,Hamburg,53.5233,10.0212,22.0,über EU-Grenzwert ab 2030,industrienah
+Rostock Am Strande,Rostock,54.0923,12.1420,22.0,über EU-Grenzwert ab 2030,verkehrsnah
+Göttingen-Verkehr,Göttingen,51.5302,9.9283,22.0,über EU-Grenzwert ab 2030,verkehrsnah
+Wolfsburg Heßlinger Straße,Wolfsburg,52.4279,10.7937,22.0,über EU-Grenzwert ab 2030,verkehrsnah
+Krefeld (Hafen),Krefeld,51.3426,6.6702,22.0,über EU-Grenzwert ab 2030,industrienah
+Gladbeck Grabenstraße 46,Gladbeck,51.5697,6.9978,22.0,über EU-Grenzwert ab 2030,verkehrsnah
+Köln Dellbrücker Hauptstraße,Köln,50.9783,7.0710,22.0,über EU-Grenzwert ab 2030,verkehrsnah
+Köln Bergisch Gladbacher Straße,Köln,50.9704,7.0475,22.0,über EU-Grenzwert ab 2030,verkehrsnah
+Koblenz-Friedrich-Ebert-Ring,Koblenz,50.3544,7.5966,22.0,über EU-Grenzwert ab 2030,Hintergrund
+Frankenthal-Europaring,Frankenthal,49.5333,8.3553,22.0,über EU-Grenzwert ab 2030,verkehrsnah
+Saarbrücken-Verkehr,Saarbrücken,49.2307,7.0032,22.0,über EU-Grenzwert ab 2030,verkehrsnah
+Chemnitz-Leipziger Str.,Chemnitz,50.8457,12.9034,22.0,über EU-Grenzwert ab 2030,verkehrsnah
+Gera Str.des Friedens,Gera,50.8704,12.0712,22.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Fichteplatz,Mainz,49.9915,8.2658,22.0,über EU-Grenzwert ab 2030,verkehrsnah
+Ingolstadt/Münchener Str.,Ingolstadt,48.7426,11.4346,22.0,über EU-Grenzwert ab 2030,verkehrsnah
+Duisburg Moerser Straße 245,Duisburg,51.4496,6.6876,22.0,über EU-Grenzwert ab 2030,verkehrsnah
+Berlin Karl-Marx-Straße II,Berlin,52.4838,13.4297,22.0,über EU-Grenzwert ab 2030,verkehrsnah
+Düren Euskirchener Straße 18/20,Düren,50.8040,6.4946,22.0,über EU-Grenzwert ab 2030,verkehrsnah
+Würzburg/Stadtring Süd,Würzburg,49.7905,9.9477,21.0,über EU-Grenzwert ab 2030,verkehrsnah
+Braunschweig-Verkehr,Braunschweig,52.2667,10.5406,21.0,über EU-Grenzwert ab 2030,verkehrsnah
+Ludwigshafen-Mundenheim,Ludwigshafen,49.4555,8.4259,21.0,über EU-Grenzwert ab 2030,industrienah
+Mainz-Zitadelle,Mainz,49.9950,8.2740,21.0,über EU-Grenzwert ab 2030,Hintergrund
+Neuwied-Hermannstraße,Neuwied,50.4314,7.4607,21.0,über EU-Grenzwert ab 2030,verkehrsnah
+Flensburg,Flensburg,54.7814,9.4381,21.0,über EU-Grenzwert ab 2030,verkehrsnah
+Jena Westbahnhofstr.,Jena,50.9248,11.5786,21.0,über EU-Grenzwert ab 2030,verkehrsnah
+Weimar Jenaer Str.,Weimar,50.9798,11.3417,21.0,über EU-Grenzwert ab 2030,verkehrsnah
+Speyer-Bahnhofstraße,Speyer,49.3277,8.4296,21.0,über EU-Grenzwert ab 2030,verkehrsnah
+Mainz-Feldbergplatz,Mainz,50.0119,8.2649,21.0,über EU-Grenzwert ab 2030,Hintergrund
+"Potsdam, Zeppelinstr.",Potsdam,52.3939,13.0375,20.0,über WHO-Richtwert,verkehrsnah
+Berlin Kantstraße,Berlin,52.5065,13.3086,20.0,über WHO-Richtwert,verkehrsnah
+Pfinztal Karlsruher Straße,Berghausen,49.0037,8.5263,20.0,über WHO-Richtwert,verkehrsnah
+Schramberg Oberndorfer Straße,Schramberg,48.2292,8.3906,20.0,über WHO-Richtwert,verkehrsnah
+Ansbach/Residenzstraße,Ansbach,49.3049,10.5723,20.0,über WHO-Richtwert,verkehrsnah
+Nürnberg/Muggenhof,"Nürnberg, Stadtteil Muggenhof",49.4622,11.0248,20.0,über WHO-Richtwert,Hintergrund
+Passau/Stelzhamerstraße,Passau,48.5736,13.4220,20.0,über WHO-Richtwert,Hintergrund
+Raunheim,Raunheim,50.0103,8.4515,20.0,über WHO-Richtwert,Hintergrund
+Wetzlar,Wetzlar,50.5672,8.5006,20.0,über WHO-Richtwert,Hintergrund
+Dortmund-Eving,Dortmund,51.5369,7.4574,20.0,über WHO-Richtwert,Hintergrund
+Essen-Vogelheim,Essen,51.4965,6.9810,20.0,über WHO-Richtwert,Hintergrund
+Bielefeld Detmolder Straße,Bielefeld,52.0056,8.5528,20.0,über WHO-Richtwert,verkehrsnah
+Mönchengladbach Friedrich-Ebert-Straße,Mönchengladbach,51.1694,6.4399,20.0,über WHO-Richtwert,verkehrsnah
+Brunsbüttel-Cuxhavener Straße,Brunsbüttel,53.8961,9.1569,20.0,über WHO-Richtwert,Hintergrund
+Halberstadt/Friedenstrasse,Halberstadt,51.8895,11.0559,20.0,über WHO-Richtwert,verkehrsnah
+Erfurt Bergstr.,Erfurt,50.9849,11.0194,20.0,über WHO-Richtwert,verkehrsnah
+Mainz-Leibnizstr.,Mainz,50.0065,8.2613,20.0,über WHO-Richtwert,Hintergrund
+Mainz-Adenauer Ufer,Mainz,50.0120,8.2668,20.0,über WHO-Richtwert,Hintergrund
+Bielefeld August-Bebel-Straße 79,Bielefeld,52.0255,8.5400,20.0,über WHO-Richtwert,verkehrsnah
+"Oranienburg, Bernauer Str.",Oranienburg,52.7557,13.2405,20.0,über WHO-Richtwert,verkehrsnah
+Aschaffenburg/Bussardweg,Aschaffenburg,49.9915,9.1180,19.0,über WHO-Richtwert,Hintergrund
+Augsburg/Bourges-Platz,Augsburg,48.3766,10.8884,19.0,über WHO-Richtwert,Hintergrund
+Neu-Ulm/Gabelsbergerstraße,Neu-Ulm,48.3971,10.0083,19.0,über WHO-Richtwert,Hintergrund
+Weiden i.d.OPf./Nikolaistraße,Weiden i.d.OPf.,49.6790,12.1594,19.0,über WHO-Richtwert,Hintergrund
+Bayreuth/Hohenzollernring,Bayreuth,49.9436,11.5701,19.0,über WHO-Richtwert,verkehrsnah
+Frankfurt Ost,Frankfurt,50.1253,8.7463,19.0,über WHO-Richtwert,Hintergrund
+Wiesbaden Süd,Wiesbaden,50.0503,8.2449,19.0,über WHO-Richtwert,Hintergrund
+Heppenheim Lehrstraße,Heppenheim,49.6432,8.6420,19.0,über WHO-Richtwert,verkehrsnah
+Duisburg-Walsum,Duisburg,51.5240,6.7484,19.0,über WHO-Richtwert,industrienah
+Mülheim-Styrum,Mülheim,51.4535,6.8651,19.0,über WHO-Richtwert,Hintergrund
+Bonn-Auerberg,Bonn,50.7536,7.0826,19.0,über WHO-Richtwert,Hintergrund
+Bielefeld Stapenhorststraße 42,Bielefeld,52.0260,8.5223,19.0,über WHO-Richtwert,verkehrsnah
+Essen-Schuir (LANUV),Essen,51.4068,6.9656,19.0,über WHO-Richtwert,Hintergrund
+Worms-Hagenstraße,Worms,49.6288,8.3648,19.0,über WHO-Richtwert,verkehrsnah
+Speyer-Nord,Speyer,49.3511,8.4230,19.0,über WHO-Richtwert,Hintergrund
+Saarbrücken-City,Saarbrücken,49.2335,6.9876,19.0,über WHO-Richtwert,Hintergrund
+Dresden-Nord,Dresden,51.0649,13.7414,19.0,über WHO-Richtwert,verkehrsnah
+Leipzig Lützner Str.,Leipzig,51.3359,12.3347,19.0,über WHO-Richtwert,verkehrsnah
+Suhl Dr.Th.-Neubauer-Str.,Suhl,50.6062,10.6854,19.0,über WHO-Richtwert,verkehrsnah
+Koblenz-Trierer Str.,Koblenz-Metternich,50.3692,7.5667,19.0,über WHO-Richtwert,verkehrsnah
+Koblenz-Deuteches Eck,Koblenz,50.3647,7.6058,19.0,über WHO-Richtwert,Hintergrund
+Düsseldorf-Lohausen,Düsseldorf,51.2774,6.7443,19.0,über WHO-Richtwert,Hintergrund
+"Cottbus, Bahnhofstr.",Cottbus,51.7566,14.3280,18.0,über WHO-Richtwert,verkehrsnah
+Berlin Wedding,Berlin,52.5430,13.3493,18.0,über WHO-Richtwert,Hintergrund
+Stuttgart-Bad Cannstatt,Stuttgart,48.8088,9.2297,18.0,über WHO-Richtwert,Hintergrund
+Heilbronn,Heilbronn,49.1655,9.2248,18.0,über WHO-Richtwert,Hintergrund
+Kehl,Kehl,48.5782,7.8023,18.0,über WHO-Richtwert,Hintergrund
+Landshut/Podewilsstraße,Landshut,48.5398,12.1571,18.0,über WHO-Richtwert,verkehrsnah
+München/Lothstraße,München,48.1545,11.5547,18.0,über WHO-Richtwert,Hintergrund
+Oberaudorf/Inntal-Autobahn,Oberaudorf,47.6485,12.1883,18.0,über WHO-Richtwert,verkehrsnah
+Bremen-Oslebshausen,Bremen,53.1317,8.7351,18.0,über WHO-Richtwert,Hintergrund
+Limburg,Limburg,50.3832,8.0610,18.0,über WHO-Richtwert,Hintergrund
+Hamburg Sternschanze,Hamburg,53.5641,9.9679,18.0,über WHO-Richtwert,Hintergrund
+Hamburg Wilhelmsburg,Hamburg,53.5079,9.9906,18.0,über WHO-Richtwert,Hintergrund
+Bottrop-Welheim,Bottrop,51.5260,6.9769,18.0,über WHO-Richtwert,industrienah
+Gelsenkirchen-Bismarck,Gelsenkirchen,51.5336,7.1019,18.0,über WHO-Richtwert,Hintergrund
+Köln-Rodenkirchen,Köln,50.8899,6.9851,18.0,über WHO-Richtwert,Hintergrund
+Leverkusen-Manfort,Leverkusen,51.0289,7.0050,18.0,über WHO-Richtwert,Hintergrund
+Trier-Ostallee,Trier,49.7542,6.6467,18.0,über WHO-Richtwert,verkehrsnah
+Mayen,Mayen,50.3302,7.2262,18.0,über WHO-Richtwert,verkehrsnah
+Ottweiler,Ottweiler,49.3995,7.1656,18.0,über WHO-Richtwert,verkehrsnah
+Lübeck Moislinger Allee,Lübeck,53.8622,10.6733,18.0,über WHO-Richtwert,verkehrsnah
+Freiberg,Freiberg,50.9163,13.3468,18.0,über WHO-Richtwert,Hintergrund
+Görlitz,Görlitz,51.1558,14.9740,18.0,über WHO-Richtwert,verkehrsnah
+Erfurt Heinrichstr,Erfurt,50.9723,11.0104,18.0,über WHO-Richtwert,verkehrsnah
+Koblenz-Mainzer Str.,Koblenz,50.3510,7.5972,18.0,über WHO-Richtwert,Hintergrund
+Pforzheim,Pforzheim,48.8890,8.6655,17.0,über WHO-Richtwert,Hintergrund
+Burghausen/Marktler Straße,Burghausen,48.1772,12.8293,17.0,über WHO-Richtwert,Hintergrund
+München/Allach,München,48.1817,11.4645,17.0,über WHO-Richtwert,Hintergrund
+Hanau,Hanau,50.1358,8.9216,17.0,über WHO-Richtwert,Hintergrund
+Gießen Johannette-Lein-Gasse,Gießen,50.5853,8.6711,17.0,über WHO-Richtwert,Hintergrund
+Köln-Chorweiler,Köln,51.0193,6.8846,17.0,über WHO-Richtwert,Hintergrund
+Düsseldorf-Lörick,Düsseldorf,51.2492,6.7324,17.0,über WHO-Richtwert,Hintergrund
+Ratingen-Tiefenbroich,Ratingen,51.3034,6.8199,17.0,über WHO-Richtwert,Hintergrund
+Münster Weseler Straße,Münster,51.9533,7.6194,17.0,über WHO-Richtwert,verkehrsnah
+Köln-Meschenich Brühler Landstraße,Köln,50.8590,6.9248,17.0,über WHO-Richtwert,verkehrsnah
+Ludwigshafen-Oppau,Ludwigshafen,49.5150,8.4023,17.0,über WHO-Richtwert,Hintergrund
+Bad Kreuznach-Bosenheimer Straße,Bad Kreuznach,49.8412,7.8662,17.0,über WHO-Richtwert,Hintergrund
+Koblenz-Rheinanlagen,Koblenz,50.3505,7.6002,17.0,über WHO-Richtwert,Hintergrund
+Zwickau-Werdauer Str.,Zwickau,50.7204,12.4866,17.0,über WHO-Richtwert,verkehrsnah
+Weimar Steubenstr.,Weimar,50.9775,11.3261,17.0,über WHO-Richtwert,verkehrsnah
+Koblenz-Jesuitenplatz,Koblenz,50.3601,7.5985,17.0,über WHO-Richtwert,Hintergrund
+Koblenz-Rübenach,Koblenz-Rübenach,50.3701,7.5177,17.0,über WHO-Richtwert,Hintergrund
+"Brandenburg, Neuendorfer Str.",Brandenburg,52.4094,12.5486,16.0,über WHO-Richtwert,verkehrsnah
+"Bernau, Lohmühlenstr.",Bernau,52.6777,13.5823,16.0,über WHO-Richtwert,verkehrsnah
+Berlin Schildhornstraße,Berlin,52.4636,13.3183,16.0,über WHO-Richtwert,verkehrsnah
+Mannheim-Nord,Mannheim,49.5441,8.4653,16.0,über WHO-Richtwert,Hintergrund
+Ulm,Ulm,48.3968,9.9790,16.0,über WHO-Richtwert,Hintergrund
+Ludwigsburg,Ludwigsburg,48.8992,9.1728,16.0,über WHO-Richtwert,Hintergrund
+Reutlingen,Reutlingen,48.4889,9.2073,16.0,über WHO-Richtwert,Hintergrund
+Bernhausen,Bernhausen,48.6775,9.2294,16.0,über WHO-Richtwert,Hintergrund
+Bamberg/Löwenbrücke,Bamberg,49.8983,10.8877,16.0,über WHO-Richtwert,Hintergrund
+Schwabach/Angerstraße,Schwabach,49.3227,11.0279,16.0,über WHO-Richtwert,Hintergrund
+Bremen-Mitte,Bremen,53.0772,8.8158,16.0,über WHO-Richtwert,Hintergrund
+Bremerhaven-Hansastraße,Bremerhaven,53.5625,8.5694,16.0,über WHO-Richtwert,Hintergrund
+Frankfurt-Schwanheim,Frankfurt am Main,50.0755,8.5763,16.0,über WHO-Richtwert,Hintergrund
+Frankfurt Riederwald,Frankfurt am Main,50.1323,8.7326,16.0,über WHO-Richtwert,Hintergrund
+Lünen-Niederaden,Lünen,51.5922,7.5698,16.0,über WHO-Richtwert,Hintergrund
+Bielefeld-Ost,Bielefeld,52.0232,8.5484,16.0,über WHO-Richtwert,Hintergrund
+Mönchengladbach-Rheydt,Mönchengladbach,51.1546,6.4256,16.0,über WHO-Richtwert,Hintergrund
+Mainz-Mombach,Mainz,50.0176,8.2168,16.0,über WHO-Richtwert,Hintergrund
+Neuwied-Hafenstraße,Neuwied,50.4247,7.4814,16.0,über WHO-Richtwert,Hintergrund
+Wittenberg/Dessauer Strasse,Lutherstadt Wittenberg,51.8675,12.5983,16.0,über WHO-Richtwert,verkehrsnah
+Aschersleben,Aschersleben,51.7595,11.4495,16.0,über WHO-Richtwert,verkehrsnah
+Magdeburg/Guericke-Stra.,Magdeburg,52.1317,11.6319,16.0,über WHO-Richtwert,verkehrsnah
+Saalfeld Friedens,Saalfeld,50.6501,11.3560,16.0,über WHO-Richtwert,verkehrsnah
+Schwerin Obotr. West,Schwerin,53.6305,11.3979,16.0,über WHO-Richtwert,verkehrsnah
+Berlin Neukölln,Berlin,52.4895,13.4308,15.0,über WHO-Richtwert,Hintergrund
+Berlin Mitte,Berlin,52.5136,13.4188,15.0,über WHO-Richtwert,Hintergrund
+Kempten (Allgäu)/Westendstraße,Kempten (Allgäu),47.7251,10.3066,15.0,über WHO-Richtwert,Hintergrund
+Schweinfurt/Obertor,Schweinfurt,50.0484,10.2321,15.0,über WHO-Richtwert,Hintergrund
+Kassel Mitte,Kassel,51.3142,9.4834,15.0,über WHO-Richtwert,Hintergrund
+Marburg,Marburg,50.8043,8.7693,15.0,über WHO-Richtwert,Hintergrund
+Wetzlar Linsenbergstraße,Wetzlar,50.5751,8.4917,15.0,über WHO-Richtwert,Hintergrund
+Neubrandenburg Woldegker Straße,Neubrandenburg,53.5588,13.2679,15.0,über WHO-Richtwert,verkehrsnah
+Hürth,Hürth,50.8762,6.8738,15.0,über WHO-Richtwert,industrienah
+Nettetal-Kaldenkirchen,Nettetal,51.3269,6.1958,15.0,über WHO-Richtwert,Hintergrund
+Wuppertal-Langerfeld,Wuppertal,51.2776,7.2319,15.0,über WHO-Richtwert,Hintergrund
+Halle/Riebeckplatz,Halle/Saale,51.4758,11.9839,15.0,über WHO-Richtwert,verkehrsnah
+Suhl F.-König-Str,Suhl,50.6115,10.6931,15.0,über WHO-Richtwert,verkehrsnah
+Mühlhausen Wanfrieder Str,Mühlhausen,51.2052,10.4484,15.0,über WHO-Richtwert,verkehrsnah
+Eggenstein,Eggenstein,49.0766,8.4067,14.0,über WHO-Richtwert,Hintergrund
+Aalen,Aalen,48.8479,10.0963,14.0,über WHO-Richtwert,Hintergrund
+Friedrichshafen,Friedrichshafen,47.6601,9.4857,14.0,über WHO-Richtwert,Hintergrund
+Konstanz,Konstanz,47.6644,9.1693,14.0,über WHO-Richtwert,Hintergrund
+Schwäbisch Hall,Schwäbisch Hall,49.1079,9.7332,14.0,über WHO-Richtwert,Hintergrund
+Karlsruhe-Nordwest,Karlsruhe,49.0286,8.3556,14.0,über WHO-Richtwert,Hintergrund
+Freiburg,Freiburg,48.0015,7.8321,14.0,über WHO-Richtwert,Hintergrund
+Tübingen,Tübingen,48.5077,9.0512,14.0,über WHO-Richtwert,Hintergrund
+Kulmbach/Konrad-Adenauer-Straße,Kulmbach,50.1031,11.4426,14.0,über WHO-Richtwert,Hintergrund
+Lindau (Bodensee)/Friedrichshafener Straße,Lindau (Bodensee),47.5575,9.6889,14.0,über WHO-Richtwert,verkehrsnah
+München/Johanneskirchen,"München, Stadtteil Johanneskirchen",48.1732,11.6480,14.0,über WHO-Richtwert,Hintergrund
+Bremen-Nord,Bremen,53.1809,8.6255,14.0,über WHO-Richtwert,Hintergrund
+Darmstadt,Darmstadt,49.8723,8.6646,14.0,über WHO-Richtwert,Hintergrund
+Fulda Zentral,Fulda,50.5464,9.6802,14.0,über WHO-Richtwert,Hintergrund
+Unna-Königsborn,Unna,51.5475,7.6938,14.0,über WHO-Richtwert,Hintergrund
+Schwerte,Schwerte,51.4488,7.5822,14.0,über WHO-Richtwert,Hintergrund
+Annaberg-Buchholz,Annaberg-Buchholz,50.5709,12.9973,14.0,über WHO-Richtwert,Hintergrund
+Plauen-Süd,Plauen,50.4861,12.1381,14.0,über WHO-Richtwert,verkehrsnah
+Berlin Karlshorst,Berlin,52.4853,13.5295,13.0,über WHO-Richtwert,Hintergrund
+Heidelberg,Heidelberg,49.4195,8.6767,13.0,über WHO-Richtwert,Hintergrund
+Neuenburg,Neuenburg,47.8190,7.5680,13.0,über WHO-Richtwert,Hintergrund
+Saal a.d. Donau/Regensburger Straße,Saal a.d. Donau,48.9042,11.9488,13.0,über WHO-Richtwert,Hintergrund
+Schwandorf/Wackersdorfer Straße,Schwandorf,49.3220,12.1281,13.0,über WHO-Richtwert,Hintergrund
+Trostberg/Schwimmbadstraße,Trostberg,48.0217,12.5382,13.0,über WHO-Richtwert,Hintergrund
+Augsburg/LfU,Augsburg,48.3260,10.9031,13.0,über WHO-Richtwert,Hintergrund
+Bremen-Ost,Bremen,53.0600,8.9170,13.0,über WHO-Richtwert,Hintergrund
+Michelstadt,Michelstadt,49.6725,9.0020,13.0,über WHO-Richtwert,Hintergrund
+Rostock-Holbeinplatz,Rostock,54.0926,12.0996,13.0,über WHO-Richtwert,verkehrsnah
+Osnabrück,Osnabrück,52.2553,8.0529,13.0,über WHO-Richtwert,Hintergrund
+Hannover,Hannover,52.3629,9.7061,13.0,über WHO-Richtwert,Hintergrund
+Datteln-Hagem,Datteln,51.6414,7.3314,13.0,über WHO-Richtwert,Hintergrund
+Solingen-Wald,Solingen,51.1838,7.0526,13.0,über WHO-Richtwert,Hintergrund
+Münster-Geist,Münster,51.9365,7.6116,13.0,über WHO-Richtwert,Hintergrund
+Jüchen-Hochneukirch,Jüchen,51.0976,6.4695,13.0,über WHO-Richtwert,industrienah
+Kaiserslautern-Rathausplatz,Kaiserslautern,49.4460,7.7673,13.0,über WHO-Richtwert,Hintergrund
+Dillingen City,Dillingen,49.3579,6.7335,13.0,über WHO-Richtwert,industrienah
+Saarlouis-Fraulautern,Saarlouis,49.3226,6.7536,13.0,über WHO-Richtwert,Hintergrund
+Borna,Borna,51.1250,12.4931,13.0,über WHO-Richtwert,verkehrsnah
+Dresden-Winckelmannstr.,Dresden,51.0361,13.7302,13.0,über WHO-Richtwert,Hintergrund
+Gera Friedericistr.,Gera,50.8779,12.0749,13.0,über WHO-Richtwert,Hintergrund
+Erfurt Krämpferstr.,Erfurt,50.9795,11.0379,13.0,über WHO-Richtwert,Hintergrund
+Wesel-Obrighoven,Wesel,51.6735,6.6551,13.0,über WHO-Richtwert,Hintergrund
+Hamburg Niendorf,Hamburg,53.6222,9.9614,13.0,über WHO-Richtwert,Hintergrund
+Potsdam-Zentrum,Potsdam,52.4014,13.0602,12.0,über WHO-Richtwert,Hintergrund
+Mehring/Sportplatz,Mehring,48.1828,12.7814,12.0,über WHO-Richtwert,Hintergrund
+Hof/LfU,Hof,50.3206,11.8975,12.0,über WHO-Richtwert,Hintergrund
+Erlangen/Kraepelinstraße,Erlangen,49.6059,10.9635,12.0,über WHO-Richtwert,Hintergrund
+Oettingen/Goethestraße,Oettingen,48.9522,10.5977,12.0,über WHO-Richtwert,Hintergrund
+Riedstadt,Riedstadt,49.8252,8.5168,12.0,über WHO-Richtwert,Hintergrund
+Rostock-Hohe Düne,Rostock - Warnemünde,54.1773,12.0979,12.0,über WHO-Richtwert,industrienah
+Ostfriesland,Emden,53.3624,7.2073,12.0,über WHO-Richtwert,Hintergrund
+Hattingen-Blankenstein,Hattingen,51.4030,7.2085,12.0,über WHO-Richtwert,Hintergrund
+Wörth-Marktplatz,Wörth,49.0523,8.2535,12.0,über WHO-Richtwert,Hintergrund
+Bernburg,Bernburg,51.8035,11.7390,12.0,über WHO-Richtwert,Hintergrund
+Magdeburg/West,Magdeburg,52.1279,11.6115,12.0,über WHO-Richtwert,Hintergrund
+Altenburg Theaterplatz,Altenburg,50.9878,12.4376,12.0,über WHO-Richtwert,Hintergrund
+Nordhausen,Nordhausen,51.4972,10.7914,12.0,über WHO-Richtwert,Hintergrund
+Jena Dammstr.,Jena,50.9335,11.5971,12.0,über WHO-Richtwert,Hintergrund
+Weimar Schwanseestr.,Weimar,50.9822,11.3210,12.0,über WHO-Richtwert,Hintergrund
+Wildau,Wildau,52.3240,13.6212,12.0,über WHO-Richtwert,Hintergrund
+Blankenfelde-Mahlow,Mahlow,52.3497,13.4243,11.0,über WHO-Richtwert,Hintergrund
+Weil am Rhein,Weil am Rhein,47.5882,7.6333,11.0,über WHO-Richtwert,Hintergrund
+Biberach,Biberach,48.0899,9.8003,11.0,über WHO-Richtwert,Hintergrund
+Baden-Baden,Baden-Baden,48.7731,8.2202,11.0,über WHO-Richtwert,Hintergrund
+Bremen-Hasenbüren,Bremen,53.1177,8.6951,11.0,über WHO-Richtwert,industrienah
+Bebra,Bebra,50.9700,9.8003,11.0,über WHO-Richtwert,Hintergrund
+Linden,Linden,50.5330,8.6844,11.0,über WHO-Richtwert,Hintergrund
+Stralsund-Knieperdamm,Stralsund,54.3192,13.0810,11.0,über WHO-Richtwert,verkehrsnah
+Wismar,Wismar,53.9023,11.4760,11.0,über WHO-Richtwert,Hintergrund
+Wolfsburg,Wolfsburg,52.4408,10.8164,11.0,über WHO-Richtwert,Hintergrund
+Emsland,Lingen,52.4986,7.3175,11.0,über WHO-Richtwert,Hintergrund
+Südoldenburg,Bösel,52.9980,7.9426,11.0,über WHO-Richtwert,industrienah
+Lüneburger Heide,Lüneburg,53.2470,10.4565,11.0,über WHO-Richtwert,Hintergrund
+Salzgitter-Drütte,Salzgitter,52.1537,10.4559,11.0,über WHO-Richtwert,industrienah
+Borken-Gemen,Borken,51.8620,6.8745,11.0,über WHO-Richtwert,Hintergrund
+Trier-Pfalzel,Trier,49.7840,6.6903,11.0,über WHO-Richtwert,Hintergrund
+Pirmasens-Innenstadt,Pirmasens,49.1920,7.6146,11.0,über WHO-Richtwert,Hintergrund
+Völklingen-City Stadionstr.,Völklingen,49.2543,6.8677,11.0,über WHO-Richtwert,Hintergrund
+Bautzen,Bautzen,51.1757,14.4438,11.0,über WHO-Richtwert,Hintergrund
+Halle/Nord,Halle/Saale,51.4962,11.9791,11.0,über WHO-Richtwert,Hintergrund
+Greiz Mollbergstr.,Greiz,50.6559,12.2052,11.0,über WHO-Richtwert,Hintergrund
+Mühlhausen Bastmarkt,Mühlhausen,51.2079,10.4510,11.0,über WHO-Richtwert,Hintergrund
+Neustadt a.d. Aisch/An der Weißen Marter,Neustadt a.d. Aisch,49.5785,10.6254,11.0,über WHO-Richtwert,Hintergrund
+Dessau/Roßlau,Roßlau,51.8858,12.2387,11.0,über WHO-Richtwert,verkehrsnah
+Neuruppin,Neuruppin,52.9319,12.8095,10.0,WHO-Richtwert eingehalten,Hintergrund
+Wiesloch,Wiesloch,49.3007,8.7001,10.0,WHO-Richtwert eingehalten,Hintergrund
+Villingen-Schwenningen,Villingen-Schwenningen,48.0487,8.4636,10.0,WHO-Richtwert eingehalten,Hintergrund
+Kleinwallstadt/Hofstetter Straße,Kleinwallstadt,49.8694,9.1715,10.0,WHO-Richtwert eingehalten,Hintergrund
+Altes Land,Jork,53.5242,9.6850,10.0,WHO-Richtwert eingehalten,Hintergrund
+Kiel-Bremerskamp,Kiel,54.3476,10.1056,10.0,WHO-Richtwert eingehalten,Hintergrund
+Leipzig-West,Leipzig,51.3179,12.2974,10.0,WHO-Richtwert eingehalten,Hintergrund
+Weißenfels/Am Krug,Weißenfels,51.1972,11.9610,10.0,WHO-Richtwert eingehalten,verkehrsnah
+Erfurt Bautzener Weg,Erfurt,50.9931,11.0566,10.0,WHO-Richtwert eingehalten,Hintergrund
+Braunschweig,Braunschweig,52.2269,10.4736,9.9,WHO-Richtwert eingehalten,Hintergrund
+Dallgow-Döberitz,Dallgow-Döberitz,52.5395,13.0488,9.9,WHO-Richtwert eingehalten,Hintergrund
+Cottbus,Cottbus,51.7468,14.3345,9.8,WHO-Richtwert eingehalten,Hintergrund
+Zittau-Ost,Zittau,50.8924,14.8228,9.8,WHO-Richtwert eingehalten,Hintergrund
+Weserbergland,Rinteln,52.1702,9.0626,9.7,WHO-Richtwert eingehalten,Hintergrund
+Elbmündung,Cuxhaven,53.8302,8.8012,9.7,WHO-Richtwert eingehalten,Hintergrund
+Saarbrücken-Eschberg,Saarbrücken,49.2372,7.0363,9.7,WHO-Richtwert eingehalten,Hintergrund
+Göttingen,Göttingen,51.5511,9.9498,9.5,WHO-Richtwert eingehalten,Hintergrund
+Jackerath,Jackerath,51.0338,6.4515,9.5,WHO-Richtwert eingehalten,industrienah
+"Potsdam, Groß Glienicke",Potsdam,52.4842,13.1237,9.4,WHO-Richtwert eingehalten,Hintergrund
+Eisenach Werneburgstr.,Eisenach,50.9783,10.3172,9.4,WHO-Richtwert eingehalten,Hintergrund
+Elsterwerda,Elsterwerda,51.4565,13.5225,9.4,WHO-Richtwert eingehalten,Hintergrund
+Frankfurt (Oder),Frankfurt (Oder),52.3347,14.5260,9.3,WHO-Richtwert eingehalten,Hintergrund
+Radebeul-Wahnsdorf,Radebeul,51.1195,13.6750,9.3,WHO-Richtwert eingehalten,Hintergrund
+Brandenburg a.d. Havel,Brandenburg,52.4204,12.5523,9.2,WHO-Richtwert eingehalten,Hintergrund
+Gärtringen,Gärtringen,48.6456,8.9044,9.2,WHO-Richtwert eingehalten,Hintergrund
+Hamburg Neugraben,Hamburg,53.4809,9.8572,9.2,WHO-Richtwert eingehalten,Hintergrund
+Lübeck-St. Jürgen,Lübeck,53.8355,10.6959,9.2,WHO-Richtwert eingehalten,Hintergrund
+Wernigerode/Bahnhof,Wernigerode,51.8394,10.7901,9.2,WHO-Richtwert eingehalten,Hintergrund
+Bitterfeld/Wolfen,Greppin,51.6512,12.3029,9.2,WHO-Richtwert eingehalten,industrienah
+Hamburg Bergstedt,Hamburg,53.6828,10.1164,9.2,WHO-Richtwert eingehalten,Hintergrund
+Berlin Buch,Berlin,52.6442,13.4831,9.1,WHO-Richtwert eingehalten,Hintergrund
+Rostock-Warnemünde,Rostock-Warnemünde,54.1713,12.0800,9.1,WHO-Richtwert eingehalten,Hintergrund
+Leuna,Leuna,51.3214,12.0321,9.1,WHO-Richtwert eingehalten,industrienah
+Eisenhüttenstadt,Eisenhüttenstadt,52.1463,14.6382,9.0,WHO-Richtwert eingehalten,industrienah
+Tauberbischofsheim,Tauberbischofsheim,49.6348,9.6579,8.9,WHO-Richtwert eingehalten,Hintergrund
+Soest-Ost,Soest,51.5707,8.1480,8.8,WHO-Richtwert eingehalten,Hintergrund
+Halberstadt,Halberstadt,51.8970,11.0574,8.8,WHO-Richtwert eingehalten,Hintergrund
+Nauen,Nauen,52.6085,12.8853,8.7,WHO-Richtwert eingehalten,Hintergrund
+Jadebusen,Wilhelmshaven,53.5962,8.0906,8.7,WHO-Richtwert eingehalten,Hintergrund
+Allertal,Walsrode,52.8294,9.6230,8.7,WHO-Richtwert eingehalten,Hintergrund
+Aachen-Burtscheid,Aachen,50.7547,6.0938,8.5,WHO-Richtwert eingehalten,Hintergrund
+Garmisch-Partenkirchen/Wasserwerk,Garmisch-Partenkirchen,47.4770,11.0574,8.4,WHO-Richtwert eingehalten,Hintergrund
+Klingenthal,Klingenthal,50.3548,12.4687,8.4,WHO-Richtwert eingehalten,Hintergrund
+Schwedt (Oder),Schwedt/Oder,53.0643,14.2851,8.3,WHO-Richtwert eingehalten,industrienah
+Berlin Marienfelde,Berlin,52.3984,13.3681,8.3,WHO-Richtwert eingehalten,Hintergrund
+Bad Reichenhall/Kirchholzstraße,"Bad Reichenhall,Kirchholzstraße",47.7334,12.8912,8.1,WHO-Richtwert eingehalten,Hintergrund
+Eichsfeld,Duderstadt,51.5076,10.2385,8.1,WHO-Richtwert eingehalten,Hintergrund
+Wendland,Lüchow,52.9570,11.1671,8.1,WHO-Richtwert eingehalten,Hintergrund
+Burgbernheim/Grüne Au,Burgbernheim,49.4441,10.3250,7.9,WHO-Richtwert eingehalten,Hintergrund
+Berlin Friedrichshagen,Berlin,52.4477,13.6471,7.8,WHO-Richtwert eingehalten,Hintergrund
+Burg,Burg,52.2684,11.8648,7.8,WHO-Richtwert eingehalten,Hintergrund
+Berlin Grunewald (3.5 m),Berlin,52.4732,13.2251,7.7,WHO-Richtwert eingehalten,Hintergrund
+Wittenberg/Bahnstrasse,Wittenberg,51.8709,12.6637,7.7,WHO-Richtwert eingehalten,Hintergrund
+Warstein,Warstein,51.4430,8.3608,7.6,WHO-Richtwert eingehalten,industrienah
+Stendal Stadtsee,Stendal,52.6021,11.8503,7.6,WHO-Richtwert eingehalten,Hintergrund
+Berlin Frohnau (3.5 m),Berlin,52.6533,13.2961,7.5,WHO-Richtwert eingehalten,Hintergrund
+Neustadt a.d. Donau/Eining,"Neustadt a.d. Donau, Gde.teil Eining",48.8532,11.7778,7.5,WHO-Richtwert eingehalten,Hintergrund
+Chemnitz Hans-Link-Straße,Chemnitz,50.8552,12.9594,7.5,WHO-Richtwert eingehalten,Hintergrund
+Lauenburg-Murjahnstraße,Lauenburg,53.3823,10.5405,7.4,WHO-Richtwert eingehalten,Hintergrund
+Oker/Harlingerode,Goslar,51.9016,10.4813,7.3,WHO-Richtwert eingehalten,Hintergrund
+Spremberg,Spremberg,51.5645,14.3764,7.2,WHO-Richtwert eingehalten,Hintergrund
+Eggebek,Eggebek,54.6167,9.3637,7.2,WHO-Richtwert eingehalten,Hintergrund
+Wittenberge,Wittenberge,52.9988,11.7385,7.1,WHO-Richtwert eingehalten,Hintergrund
+Brockau,Netzschkau OT Brockau,50.6081,12.2111,7.0,WHO-Richtwert eingehalten,Hintergrund
+Rostock-Stuthof,Rostock-Stuthof,54.1616,12.1741,6.9,WHO-Richtwert eingehalten,Hintergrund
+Hasenholz (Buckow),Buckow,52.5639,14.0152,6.8,WHO-Richtwert eingehalten,Hintergrund
+Liebschützberg,Liebschützberg,51.3526,13.1322,6.4,WHO-Richtwert eingehalten,Hintergrund
+Ostfries. Inseln,Norderney,53.7153,7.2140,6.3,WHO-Richtwert eingehalten,Hintergrund
+Bornhöved,Ruhwinkel,54.0932,10.2406,6.2,WHO-Richtwert eingehalten,Hintergrund
+Neubrandenburg Südstadt,Neubrandenburg,53.5461,13.2682,6.0,WHO-Richtwert eingehalten,Hintergrund
+Spreewald,Neu Zauche,51.8975,14.0569,5.7,WHO-Richtwert eingehalten,Hintergrund
+Güstrow,Güstrow,53.7818,12.1755,5.7,WHO-Richtwert eingehalten,Hintergrund
+Solling-Süd,"Uslar, OT Schönhagen",51.7088,9.5546,5.6,WHO-Richtwert eingehalten,Hintergrund
+Andechs/Rothenfeld,"Andechs, Gde.teil Rothenfeld",47.9688,11.2202,5.5,WHO-Richtwert eingehalten,Hintergrund
+Göhlen,Göhlen,53.3074,11.3733,5.5,WHO-Richtwert eingehalten,Hintergrund
+Schwartenberg,Neuhausen,50.6591,13.4651,5.5,WHO-Richtwert eingehalten,Hintergrund
+Lütte (Belzig),"Amt Belzig, Gemeinde Lütte",52.1942,12.5614,5.3,WHO-Richtwert eingehalten,Hintergrund
+Fürth/Odenwald,Fürth/Odenwald,49.6535,8.8173,5.3,WHO-Richtwert eingehalten,Hintergrund
+Zinnwald,Zinnwald,50.7315,13.7515,5.3,WHO-Richtwert eingehalten,Hintergrund
+Biringen,Rehlingen-Siersburg,49.4169,6.5520,5.1,WHO-Richtwert eingehalten,Hintergrund
+Domäne Bobbe,Dornbock (Bobbe),51.8373,11.8914,5.1,WHO-Richtwert eingehalten,Hintergrund
+Dreißigacker,Dreißigacker,50.5618,10.3753,4.9,WHO-Richtwert eingehalten,Hintergrund
+Zierenberg,Zierenberg,51.3608,9.2712,4.8,WHO-Richtwert eingehalten,Hintergrund
+Gülzow,Gülzow,53.8178,12.0647,4.8,WHO-Richtwert eingehalten,Hintergrund
+Westerwald-Neuhäusel,Neuhäusel,50.4243,7.7299,4.7,WHO-Richtwert eingehalten,Hintergrund
+Tiefenbach/Altenschneeberg,"Tiefenbach, Gde.teil Altenschneeberg",49.4385,12.5489,4.6,WHO-Richtwert eingehalten,Hintergrund
+Burg Herzberg,Breitenbach/Herzberg,50.7704,9.4594,4.6,WHO-Richtwert eingehalten,Hintergrund
+Löcknitz,Mewegen,53.5205,14.2574,4.6,WHO-Richtwert eingehalten,Hintergrund
+Simmerath (Eifel),Simmerath,50.6532,6.2810,4.6,WHO-Richtwert eingehalten,Hintergrund
+Westpfalz-Dunzweiler,Dunzweiler,49.4231,7.2935,4.5,WHO-Richtwert eingehalten,Hintergrund
+Waldhof,Lüder-Langenbrügge,52.8009,10.7561,4.5,WHO-Richtwert eingehalten,Hintergrund
+Schwäbische Alb,Erpfingen,48.3458,9.2076,4.4,WHO-Richtwert eingehalten,Hintergrund
+Leizen,"Minzow, OT Woldzegarten",53.3963,12.4639,4.4,WHO-Richtwert eingehalten,Hintergrund
+Spessart,Jossgrund,50.1644,9.3994,4.3,WHO-Richtwert eingehalten,Hintergrund
+Zartau/Waldstation,Klötze,52.5931,11.1723,4.3,WHO-Richtwert eingehalten,Hintergrund
+Westerwald-Herdorf,Herdorf,50.7668,7.9735,4.2,WHO-Richtwert eingehalten,Hintergrund
+Neuhaus,Neuhaus,50.5000,11.1346,4.2,WHO-Richtwert eingehalten,Hintergrund
+Kleiner Feldberg,Glashütten,50.2219,8.4461,4.0,WHO-Richtwert eingehalten,Hintergrund
+Garz,Garz,54.3235,13.3421,4.0,WHO-Richtwert eingehalten,Hintergrund
+Niesky,Sproitz,51.2854,14.7497,4.0,WHO-Richtwert eingehalten,Hintergrund
+Kellerwald,Edertal-Hemfurth,51.1548,9.0318,3.9,WHO-Richtwert eingehalten,Hintergrund
+Westerland,Westerland,54.9231,8.3080,3.8,WHO-Richtwert eingehalten,Hintergrund
+Bad Hindelang/Unterjoch,"Bad Hindelang, Gde.teil Unterjoch",47.5411,10.4366,3.6,WHO-Richtwert eingehalten,Hintergrund
+Witzenhausen/Wald,Witzenhausen/Wald,51.2918,9.7746,3.6,WHO-Richtwert eingehalten,Hintergrund
+Netphen Rothaargebirge,Netphen,50.9303,8.1919,3.6,WHO-Richtwert eingehalten,Hintergrund
+Zingst,Zingst,54.4368,12.7250,3.6,WHO-Richtwert eingehalten,Hintergrund
+Possen,Sondershausen,51.3333,10.8672,3.5,WHO-Richtwert eingehalten,Hintergrund
+Wurmberg,Braunlage,51.7582,10.6125,3.4,WHO-Richtwert eingehalten,Hintergrund
+Hunsrück-Leisel,Leisel,49.7409,7.1934,3.4,WHO-Richtwert eingehalten,Hintergrund
+Pfälzerwald-Hortenkopf,Hortenkopf/Weissenberg,49.2703,7.8264,3.4,WHO-Richtwert eingehalten,Hintergrund
+Unterharz / Friedrichsbrunn,Friedrichsbrunn,51.6624,11.0434,3.2,WHO-Richtwert eingehalten,Hintergrund
+Forellenbach,Sankt Oswald,48.9476,13.4206,3.2,WHO-Richtwert eingehalten,Hintergrund
+Hummelshain,Hummelshain,50.7916,11.6612,3.0,WHO-Richtwert eingehalten,Hintergrund
+Westeifel Wascheid,Wascheid,50.2665,6.3781,2.7,WHO-Richtwert eingehalten,Hintergrund
+Schwarzwald-Süd,Münstertal,47.8099,7.7645,2.6,WHO-Richtwert eingehalten,Hintergrund
+Wasserkuppe,Wasserkuppe,50.4977,9.9359,2.6,WHO-Richtwert eingehalten,Hintergrund
+Neuglobsow,Neuglobsow,53.1423,13.0323,2.5,WHO-Richtwert eingehalten,Hintergrund
+Brocken,Schierke,51.7986,10.6183,2.4,WHO-Richtwert eingehalten,Hintergrund
+Schmücke,Gehlberg,50.6546,10.7694,2.4,WHO-Richtwert eingehalten,Hintergrund
+Schauinsland,Oberried-Hofsgrund,47.9129,7.9040,1.2,WHO-Richtwert eingehalten,Hintergrund
+Zugspitze Schneefernerhaus,Zugspitze,47.4144,10.9807,0.36,WHO-Richtwert eingehalten,Hintergrund

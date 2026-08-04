@@ -1,0 +1,564 @@
+PLZ,Ort,Messstelle,Standort,NO₂ 2025,Bewertung
+52080,Aachen,Aachen-Haaren,verkehrsnah,28,über EU-Grenzwert ab 2030
+52070,Aachen,Aachen Adalbertsteinweg,verkehrsnah,27,über EU-Grenzwert ab 2030
+52070,Aachen,Aachen Wilhelmstraße,verkehrsnah,24,über EU-Grenzwert ab 2030
+52066,Aachen,Aachen-Burtscheid,Hintergrund,"8,5",WHO-Richtwert eingehalten
+73430,Aalen,Aalen,Hintergrund,14,über WHO-Richtwert
+04600,Altenburg,Altenburg Theaterplatz,Hintergrund,12,über WHO-Richtwert
+14806,"Amt Belzig, Gemeinde Lütte",Lütte (Belzig),Hintergrund,"5,3",WHO-Richtwert eingehalten
+82346,"Andechs, Gde.teil Rothenfeld",Andechs/Rothenfeld,Hintergrund,"5,5",WHO-Richtwert eingehalten
+09456,Annaberg-Buchholz,Annaberg-Buchholz,Hintergrund,14,über WHO-Richtwert
+91522,Ansbach,Ansbach/Residenzstraße,verkehrsnah,20,über WHO-Richtwert
+63741,Aschaffenburg,Aschaffenburg/Bussardweg,Hintergrund,19,über WHO-Richtwert
+06449,Aschersleben,Aschersleben,verkehrsnah,16,über WHO-Richtwert
+86150,Augsburg,Augsburg/Karlstraße,verkehrsnah,27,über EU-Grenzwert ab 2030
+86153,Augsburg,Augsburg/Bourges-Platz,Hintergrund,19,über WHO-Richtwert
+86179,Augsburg,Augsburg/LfU,Hintergrund,13,über WHO-Richtwert
+87541,"Bad Hindelang, Gde.teil Unterjoch",Bad Hindelang/Unterjoch,Hintergrund,"3,6",WHO-Richtwert eingehalten
+55543,Bad Kreuznach,Bad Kreuznach-Bosenheimer Straße,Hintergrund,17,über WHO-Richtwert
+83435,"Bad Reichenhall,Kirchholzstraße",Bad Reichenhall/Kirchholzstraße,Hintergrund,"8,1",WHO-Richtwert eingehalten
+76530,Baden-Baden,Baden-Baden,Hintergrund,11,über WHO-Richtwert
+96047,Bamberg,Bamberg/Löwenbrücke,Hintergrund,16,über WHO-Richtwert
+02625,Bautzen,Bautzen,Hintergrund,11,über WHO-Richtwert
+95444,Bayreuth,Bayreuth/Hohenzollernring,verkehrsnah,19,über WHO-Richtwert
+36179,Bebra,Bebra,Hintergrund,11,über WHO-Richtwert
+64625,Bensheim,Bensheim Nibelungenstraße,verkehrsnah,26,über EU-Grenzwert ab 2030
+76327,Berghausen,Pfinztal Karlsruher Straße,verkehrsnah,20,über WHO-Richtwert
+14059,Berlin,Berlin Spandauer Damm,verkehrsnah,36,über EU-Grenzwert ab 2030
+12045,Berlin,Berlin Sonnenallee,verkehrsnah,30,über EU-Grenzwert ab 2030
+12051,Berlin,Berlin Herrmannstraße,verkehrsnah,29,über EU-Grenzwert ab 2030
+10249,Berlin,Berlin Landsberger Allee,verkehrsnah,29,über EU-Grenzwert ab 2030
+10961,Berlin,Berlin Mehringdamm,verkehrsnah,29,über EU-Grenzwert ab 2030
+12043,Berlin,Berlin Herrmannplatz,verkehrsnah,28,über EU-Grenzwert ab 2030
+12107,Berlin,Berlin Mariendorfer Damm 148,verkehrsnah,26,über EU-Grenzwert ab 2030
+12051,Berlin,Berlin Silbersteinstraße 5,verkehrsnah,26,über EU-Grenzwert ab 2030
+10117,Berlin,Berlin Leipziger Straße 32,verkehrsnah,25,über EU-Grenzwert ab 2030
+10827,Berlin,Berlin Hauptstraße,verkehrsnah,25,über EU-Grenzwert ab 2030
+10247,Berlin,Berlin Frankfurter Allee,verkehrsnah,24,über EU-Grenzwert ab 2030
+10117,Berlin,Berlin Leipziger Straße (MC),verkehrsnah,24,über EU-Grenzwert ab 2030
+12043,Berlin,Berlin Karl-Marx-Straße II,verkehrsnah,22,über EU-Grenzwert ab 2030
+10627,Berlin,Berlin Kantstraße,verkehrsnah,20,über WHO-Richtwert
+13353,Berlin,Berlin Wedding,Hintergrund,18,über WHO-Richtwert
+12163,Berlin,Berlin Schildhornstraße,verkehrsnah,16,über WHO-Richtwert
+12047,Berlin,Berlin Neukölln,Hintergrund,15,über WHO-Richtwert
+10179,Berlin,Berlin Mitte,Hintergrund,15,über WHO-Richtwert
+10318,Berlin,Berlin Karlshorst,Hintergrund,13,über WHO-Richtwert
+13125,Berlin,Berlin Buch,Hintergrund,"9,1",WHO-Richtwert eingehalten
+12307,Berlin,Berlin Marienfelde,Hintergrund,"8,3",WHO-Richtwert eingehalten
+12587,Berlin,Berlin Friedrichshagen,Hintergrund,"7,8",WHO-Richtwert eingehalten
+14193,Berlin,Berlin Grunewald (3.5 m),Hintergrund,"7,7",WHO-Richtwert eingehalten
+13465,Berlin,Berlin Frohnau (3.5 m),Hintergrund,"7,5",WHO-Richtwert eingehalten
+16321,Bernau,"Bernau, Lohmühlenstr.",verkehrsnah,16,über WHO-Richtwert
+06406,Bernburg,Bernburg,Hintergrund,12,über WHO-Richtwert
+70794,Bernhausen,Bernhausen,Hintergrund,16,über WHO-Richtwert
+88400,Biberach,Biberach,Hintergrund,11,über WHO-Richtwert
+33615,Bielefeld,Bielefeld Stapenhorststraße 14,verkehrsnah,25,über EU-Grenzwert ab 2030
+33602,Bielefeld,Bielefeld Kreuzstraße 7,verkehrsnah,23,über EU-Grenzwert ab 2030
+33604,Bielefeld,Bielefeld Detmolder Straße,verkehrsnah,20,über WHO-Richtwert
+33602,Bielefeld,Bielefeld August-Bebel-Straße 79,verkehrsnah,20,über WHO-Richtwert
+33615,Bielefeld,Bielefeld Stapenhorststraße 42,verkehrsnah,19,über WHO-Richtwert
+33607,Bielefeld,Bielefeld-Ost,Hintergrund,16,über WHO-Richtwert
+44807,Bochum,Bochum Herner Straße 385,verkehrsnah,27,über EU-Grenzwert ab 2030
+44809,Bochum,Bochum Dorstener Straße 229,verkehrsnah,25,über EU-Grenzwert ab 2030
+44809,Bochum,Bochum Herner Straße 226,verkehrsnah,24,über EU-Grenzwert ab 2030
+44809,Bochum,Bochum Dorstener Straße,verkehrsnah,23,über EU-Grenzwert ab 2030
+53115,Bonn,Bonn Reuterstraße,verkehrsnah,25,über EU-Grenzwert ab 2030
+53117,Bonn,Bonn-Auerberg,Hintergrund,19,über WHO-Richtwert
+46325,Borken,Borken-Gemen,Hintergrund,11,über WHO-Richtwert
+04552,Borna,Borna,verkehrsnah,13,über WHO-Richtwert
+46238,Bottrop,Bottrop-Welheim,industrienah,18,über WHO-Richtwert
+14770,Brandenburg,"Brandenburg, Neuendorfer Str.",verkehrsnah,16,über WHO-Richtwert
+14770,Brandenburg,Brandenburg a.d. Havel,Hintergrund,"9,2",WHO-Richtwert eingehalten
+38700,Braunlage,Wurmberg,Hintergrund,"3,4",WHO-Richtwert eingehalten
+38102,Braunschweig,Braunschweig-Verkehr,verkehrsnah,21,über EU-Grenzwert ab 2030
+38122,Braunschweig,Braunschweig,Hintergrund,"9,9",WHO-Richtwert eingehalten
+36287,Breitenbach/Herzberg,Burg Herzberg,Hintergrund,"4,6",WHO-Richtwert eingehalten
+28219,Bremen,Bremen-Nordstraße,verkehrsnah,27,über EU-Grenzwert ab 2030
+28203,Bremen,Bremen-Dobben,verkehrsnah,26,über EU-Grenzwert ab 2030
+28237,Bremen,Bremen-Oslebshausen,Hintergrund,18,über WHO-Richtwert
+28203,Bremen,Bremen-Mitte,Hintergrund,16,über WHO-Richtwert
+28757,Bremen,Bremen-Nord,Hintergrund,14,über WHO-Richtwert
+28327,Bremen,Bremen-Ost,Hintergrund,13,über WHO-Richtwert
+28197,Bremen,Bremen-Hasenbüren,industrienah,11,über WHO-Richtwert
+27568,Bremerhaven,Bremerhaven-Hansastraße,Hintergrund,16,über WHO-Richtwert
+25541,Brunsbüttel,Brunsbüttel-Cuxhavener Straße,Hintergrund,20,über WHO-Richtwert
+15377,Buckow,Hasenholz (Buckow),Hintergrund,"6,8",WHO-Richtwert eingehalten
+39288,Burg,Burg,Hintergrund,"7,8",WHO-Richtwert eingehalten
+91593,Burgbernheim,Burgbernheim/Grüne Au,Hintergrund,"7,9",WHO-Richtwert eingehalten
+84489,Burghausen,Burghausen/Marktler Straße,Hintergrund,17,über WHO-Richtwert
+26219,Bösel,Südoldenburg,industrienah,11,über WHO-Richtwert
+09113,Chemnitz,Chemnitz-Leipziger Str.,verkehrsnah,22,über EU-Grenzwert ab 2030
+09131,Chemnitz,Chemnitz Hans-Link-Straße,Hintergrund,"7,5",WHO-Richtwert eingehalten
+03046,Cottbus,"Cottbus, Bahnhofstr.",verkehrsnah,18,über WHO-Richtwert
+03050,Cottbus,Cottbus,Hintergrund,"9,8",WHO-Richtwert eingehalten
+27478,Cuxhaven,Elbmündung,Hintergrund,"9,7",WHO-Richtwert eingehalten
+14624,Dallgow-Döberitz,Dallgow-Döberitz,Hintergrund,"9,9",WHO-Richtwert eingehalten
+64283,Darmstadt,Darmstadt Hügelstraße I,verkehrsnah,32,über EU-Grenzwert ab 2030
+64283,Darmstadt,Darmstadt Heinrichstraße II,verkehrsnah,27,über EU-Grenzwert ab 2030
+64283,Darmstadt,Darmstadt Hügelstraße,verkehrsnah,23,über EU-Grenzwert ab 2030
+64287,Darmstadt,Darmstadt,Hintergrund,14,über WHO-Richtwert
+45711,Datteln,Datteln-Hagem,Hintergrund,13,über WHO-Richtwert
+66763,Dillingen,Dillingen City,industrienah,13,über WHO-Richtwert
+06369,Dornbock (Bobbe),Domäne Bobbe,Hintergrund,"5,1",WHO-Richtwert eingehalten
+44145,Dortmund,Dortmund Bornstraße,verkehrsnah,36,über EU-Grenzwert ab 2030
+44145,Dortmund,Dortmund Brackeler Straße,verkehrsnah,32,über EU-Grenzwert ab 2030
+44379,Dortmund,Dortmund Bärenbruch,verkehrsnah,32,über EU-Grenzwert ab 2030
+44145,Dortmund,Dortmund Borsigstraße 53,verkehrsnah,31,über EU-Grenzwert ab 2030
+44147,Dortmund,Dortmund Mallinckrodtstraße 192,verkehrsnah,30,über EU-Grenzwert ab 2030
+44139,Dortmund,Dortmund Ruhrallee 61,verkehrsnah,28,über EU-Grenzwert ab 2030
+44141,Dortmund,Dortmund Märkische Straße 57,verkehrsnah,26,über EU-Grenzwert ab 2030
+44139,Dortmund,Dortmund B1 Rheinlanddamm,verkehrsnah,25,über EU-Grenzwert ab 2030
+44141,Dortmund,Dortmund B1 Westfalendamm,verkehrsnah,24,über EU-Grenzwert ab 2030
+44145,Dortmund,Dortmund-Eving,Hintergrund,20,über WHO-Richtwert
+98617,Dreißigacker,Dreißigacker,Hintergrund,"4,9",WHO-Richtwert eingehalten
+01069,Dresden,Dresden-Bergstr.,verkehrsnah,25,über EU-Grenzwert ab 2030
+01097,Dresden,Dresden-Nord,verkehrsnah,19,über WHO-Richtwert
+01069,Dresden,Dresden-Winckelmannstr.,Hintergrund,13,über WHO-Richtwert
+37115,Duderstadt,Eichsfeld,Hintergrund,"8,1",WHO-Richtwert eingehalten
+47198,Duisburg,Duisburg Duisburger Straße 66,verkehrsnah,28,über EU-Grenzwert ab 2030
+47169,Duisburg,Duisburg-Bruckhausen,industrienah,26,über EU-Grenzwert ab 2030
+47051,Duisburg,Duisburg Friedrich-Wilhelm-Straße 25,verkehrsnah,26,über EU-Grenzwert ab 2030
+47053,Duisburg,Duisburg Karl-Jarres-Straße 69,verkehrsnah,26,über EU-Grenzwert ab 2030
+47051,Duisburg,Duisburg Kardinal-Galen-Straße,verkehrsnah,25,über EU-Grenzwert ab 2030
+47137,Duisburg,Duisburg Meiderich Bahnhofstraße,verkehrsnah,25,über EU-Grenzwert ab 2030
+33602,Duisburg,Bielefeld-Mitte,verkehrsnah,23,über EU-Grenzwert ab 2030
+47198,Duisburg,Duisburg Moerser Straße 245,verkehrsnah,22,über EU-Grenzwert ab 2030
+47179,Duisburg,Duisburg-Walsum,industrienah,19,über WHO-Richtwert
+66916,Dunzweiler,Westpfalz-Dunzweiler,Hintergrund,"4,5",WHO-Richtwert eingehalten
+52351,Düren,Düren Euskirchener Straße 18/20,verkehrsnah,22,über EU-Grenzwert ab 2030
+40215,Düsseldorf,Düsseldorf Corneliusstraße,verkehrsnah,32,über EU-Grenzwert ab 2030
+40223,Düsseldorf,Düsseldorf Südring 51,verkehrsnah,32,über EU-Grenzwert ab 2030
+40225,Düsseldorf,Düsseldorf-Bilk,verkehrsnah,31,über EU-Grenzwert ab 2030
+40215,Düsseldorf,Düsseldorf Herzogstraße 37,verkehrsnah,31,über EU-Grenzwert ab 2030
+40225,Düsseldorf,Düsseldorf Merowingerstraße,verkehrsnah,31,über EU-Grenzwert ab 2030
+40629,Düsseldorf,Düsseldorf Ludenberger Straße,verkehrsnah,29,über EU-Grenzwert ab 2030
+40229,Düsseldorf,Düsseldorf Bernburger Straße,verkehrsnah,29,über EU-Grenzwert ab 2030
+40474,Düsseldorf,Düsseldorf Uerdinger Straße 108,verkehrsnah,29,über EU-Grenzwert ab 2030
+40549,Düsseldorf,Düsseldorf Burgunderstraße,verkehrsnah,27,über EU-Grenzwert ab 2030
+40479,Düsseldorf,Düsseldorf Kaiserstraße 31,verkehrsnah,27,über EU-Grenzwert ab 2030
+40221,Düsseldorf,Düsseldorf Südring,verkehrsnah,25,über EU-Grenzwert ab 2030
+40474,Düsseldorf,Köln Aachener Straße 491,verkehrsnah,23,über EU-Grenzwert ab 2030
+40474,Düsseldorf,Düsseldorf-Lohausen,Hintergrund,19,über WHO-Richtwert
+40547,Düsseldorf,Düsseldorf-Lörick,Hintergrund,17,über WHO-Richtwert
+34549,Edertal-Hemfurth,Kellerwald,Hintergrund,"3,9",WHO-Richtwert eingehalten
+24852,Eggebek,Eggebek,Hintergrund,"7,2",WHO-Richtwert eingehalten
+76344,Eggenstein,Eggenstein,Hintergrund,14,über WHO-Richtwert
+99817,Eisenach,Eisenach Werneburgstr.,Hintergrund,"9,4",WHO-Richtwert eingehalten
+15890,Eisenhüttenstadt,Eisenhüttenstadt,industrienah,9,WHO-Richtwert eingehalten
+25335,Elmshorn,Elmshorn-Holstenstraße,verkehrsnah,23,über EU-Grenzwert ab 2030
+04910,Elsterwerda,Elsterwerda,Hintergrund,"9,4",WHO-Richtwert eingehalten
+26725,Emden,Ostfriesland,Hintergrund,12,über WHO-Richtwert
+99089,Erfurt,Erfurt Bergstr.,verkehrsnah,20,über WHO-Richtwert
+99092,Erfurt,Erfurt Heinrichstr,verkehrsnah,18,über WHO-Richtwert
+99084,Erfurt,Erfurt Krämpferstr.,Hintergrund,13,über WHO-Richtwert
+99085,Erfurt,Erfurt Bautzener Weg,Hintergrund,10,WHO-Richtwert eingehalten
+91056,Erlangen,Erlangen/Kraepelinstraße,Hintergrund,12,über WHO-Richtwert
+72820,Erpfingen,Schwäbische Alb,Hintergrund,"4,4",WHO-Richtwert eingehalten
+52249,Eschweiler,Eschweiler Indestraße,verkehrsnah,26,über EU-Grenzwert ab 2030
+45145,Essen,Essen Kruppstraße 117,verkehrsnah,34,über EU-Grenzwert ab 2030
+45147,Essen,Essen-Frohnhausen,verkehrsnah,31,über EU-Grenzwert ab 2030
+45326,Essen,Essen Altenessener Straße 255,verkehrsnah,31,über EU-Grenzwert ab 2030
+45326,Essen,Essen Gladbecker Straße,verkehrsnah,29,über EU-Grenzwert ab 2030
+45130,Essen,Essen Alfredstraße 9/11,verkehrsnah,27,über EU-Grenzwert ab 2030
+45307,Essen,Essen Krayer Straße 213,verkehrsnah,27,über EU-Grenzwert ab 2030
+45239,Essen,Essen Brückstraße,verkehrsnah,24,über EU-Grenzwert ab 2030
+45139,Essen,Essen Hombrucher Straße 21,verkehrsnah,24,über EU-Grenzwert ab 2030
+45239,Essen,Essen Abteistraße,verkehrsnah,24,über EU-Grenzwert ab 2030
+45138,Essen,Essen-Ost Steeler Straße,verkehrsnah,23,über EU-Grenzwert ab 2030
+45356,Essen,Essen-Vogelheim,Hintergrund,20,über WHO-Richtwert
+45133,Essen,Essen-Schuir (LANUV),Hintergrund,19,über WHO-Richtwert
+24937,Flensburg,Flensburg,verkehrsnah,21,über EU-Grenzwert ab 2030
+67227,Frankenthal,Frankenthal-Europaring,verkehrsnah,22,über EU-Grenzwert ab 2030
+60316,Frankfurt,Frankfurt Friedberger Landstraße,verkehrsnah,27,über EU-Grenzwert ab 2030
+65929,Frankfurt,Frankfurt-Höchst,Hintergrund,26,über EU-Grenzwert ab 2030
+60314,Frankfurt,Frankfurt Ost,Hintergrund,19,über WHO-Richtwert
+15232,Frankfurt (Oder),"Frankfurt (Oder), Leipziger Str.",verkehrsnah,28,über EU-Grenzwert ab 2030
+15234,Frankfurt (Oder),Frankfurt (Oder),Hintergrund,"9,3",WHO-Richtwert eingehalten
+60313,Frankfurt am Main,Frankfurt Hochstraße,verkehrsnah,35,über EU-Grenzwert ab 2030
+60386,Frankfurt am Main,Frankfurt Am Erlenbruch II,verkehrsnah,32,über EU-Grenzwert ab 2030
+60313,Frankfurt am Main,Frankfurt Battonnstraße,verkehrsnah,29,über EU-Grenzwert ab 2030
+60386,Frankfurt am Main,Frankfurt Am Erlenbruch I,verkehrsnah,29,über EU-Grenzwert ab 2030
+65929,Frankfurt am Main,Frankfurt Kasinostraße,verkehrsnah,29,über EU-Grenzwert ab 2030
+60529,Frankfurt am Main,Frankfurt-Schwanheim,Hintergrund,16,über WHO-Richtwert
+60386,Frankfurt am Main,Frankfurt Riederwald,Hintergrund,16,über WHO-Richtwert
+09599,Freiberg,Freiberg,Hintergrund,18,über WHO-Richtwert
+79102,Freiburg,Freiburg Schwarzwaldstraße,verkehrsnah,25,über EU-Grenzwert ab 2030
+79106,Freiburg,Freiburg,Hintergrund,14,über WHO-Richtwert
+06493,Friedrichsbrunn,Unterharz / Friedrichsbrunn,Hintergrund,"3,2",WHO-Richtwert eingehalten
+88046,Friedrichshafen,Friedrichshafen,Hintergrund,14,über WHO-Richtwert
+36037,Fulda,Fulda Petersberger Straße,verkehrsnah,25,über EU-Grenzwert ab 2030
+36043,Fulda,Fulda Zentral,Hintergrund,14,über WHO-Richtwert
+64658,Fürth/Odenwald,Fürth/Odenwald,Hintergrund,"5,3",WHO-Richtwert eingehalten
+82467,Garmisch-Partenkirchen,Garmisch-Partenkirchen/Wasserwerk,Hintergrund,"8,4",WHO-Richtwert eingehalten
+18574,Garz,Garz,Hintergrund,4,WHO-Richtwert eingehalten
+98559,Gehlberg,Schmücke,Hintergrund,"2,4",WHO-Richtwert eingehalten
+45881,Gelsenkirchen,Gelsenkirchen Kurt-Schumacher-Straße,verkehrsnah,29,über EU-Grenzwert ab 2030
+45889,Gelsenkirchen,Gelsenkirchen-Bismarck,Hintergrund,18,über WHO-Richtwert
+07545,Gera,Gera Theaterstr. PS,verkehrsnah,24,über EU-Grenzwert ab 2030
+07548,Gera,Gera Str.des Friedens,verkehrsnah,22,über EU-Grenzwert ab 2030
+07545,Gera,Gera Friedericistr.,Hintergrund,13,über WHO-Richtwert
+35390,Gießen,Gießen Westanlage,verkehrsnah,26,über EU-Grenzwert ab 2030
+35390,Gießen,Gießen Johannette-Lein-Gasse,Hintergrund,17,über WHO-Richtwert
+45964,Gladbeck,Gladbeck Grabenstraße 46,verkehrsnah,22,über EU-Grenzwert ab 2030
+61479,Glashütten,Kleiner Feldberg,Hintergrund,4,WHO-Richtwert eingehalten
+38642,Goslar,Oker/Harlingerode,Hintergrund,"7,3",WHO-Richtwert eingehalten
+07973,Greiz,Greiz Mollbergstr.,Hintergrund,11,über WHO-Richtwert
+06803,Greppin,Bitterfeld/Wolfen,industrienah,"9,2",WHO-Richtwert eingehalten
+71116,Gärtringen,Gärtringen,Hintergrund,"9,2",WHO-Richtwert eingehalten
+19288,Göhlen,Göhlen,Hintergrund,"5,5",WHO-Richtwert eingehalten
+02828,Görlitz,Görlitz,verkehrsnah,18,über WHO-Richtwert
+37073,Göttingen,Göttingen-Verkehr,verkehrsnah,22,über EU-Grenzwert ab 2030
+37075,Göttingen,Göttingen,Hintergrund,"9,5",WHO-Richtwert eingehalten
+18276,Gülzow,Gülzow,Hintergrund,"4,8",WHO-Richtwert eingehalten
+18273,Güstrow,Güstrow,Hintergrund,"5,7",WHO-Richtwert eingehalten
+58097,Hagen,Hagen Märkischer Ring 85,verkehrsnah,31,über EU-Grenzwert ab 2030
+58095,Hagen,Hagen Graf-von-Galen-Ring,verkehrsnah,28,über EU-Grenzwert ab 2030
+58089,Hagen,Hagen Eckeseyer Str. 7,verkehrsnah,26,über EU-Grenzwert ab 2030
+58095,Hagen,Hagen Bergischer Ring 32,verkehrsnah,23,über EU-Grenzwert ab 2030
+38820,Halberstadt,Halberstadt/Friedenstrasse,verkehrsnah,20,über WHO-Richtwert
+38820,Halberstadt,Halberstadt,Hintergrund,"8,8",WHO-Richtwert eingehalten
+06114,Halle/Saale,Halle/Paracelsusstr.,verkehrsnah,24,über EU-Grenzwert ab 2030
+06110,Halle/Saale,Halle/Riebeckplatz,verkehrsnah,15,über WHO-Richtwert
+06114,Halle/Saale,Halle/Nord,Hintergrund,11,über WHO-Richtwert
+22305,Hamburg,Hamburg Habichtstraße,verkehrsnah,33,über EU-Grenzwert ab 2030
+22769,Hamburg,Hamburg Kieler Straße,verkehrsnah,30,über EU-Grenzwert ab 2030
+22769,Hamburg,Hamburg Stresemannstraße,verkehrsnah,29,über EU-Grenzwert ab 2030
+22765,Hamburg,Hamburg Max-Brauer-Allee II (Straße),verkehrsnah,28,über EU-Grenzwert ab 2030
+22767,Hamburg,Hamburg Altona Elbhang,Hintergrund,23,über EU-Grenzwert ab 2030
+20457,Hamburg,Hamburg Hafen,Hintergrund,23,über EU-Grenzwert ab 2030
+20539,Hamburg,Hamburg Veddel,industrienah,22,über EU-Grenzwert ab 2030
+20357,Hamburg,Hamburg Sternschanze,Hintergrund,18,über WHO-Richtwert
+21107,Hamburg,Hamburg Wilhelmsburg,Hintergrund,18,über WHO-Richtwert
+22453,Hamburg,Hamburg Niendorf,Hintergrund,13,über WHO-Richtwert
+21147,Hamburg,Hamburg Neugraben,Hintergrund,"9,2",WHO-Richtwert eingehalten
+22395,Hamburg,Hamburg Bergstedt,Hintergrund,"9,2",WHO-Richtwert eingehalten
+31785,Hameln,Hameln-Verkehr,verkehrsnah,28,über EU-Grenzwert ab 2030
+63450,Hanau,Hanau,Hintergrund,17,über WHO-Richtwert
+30459,Hannover,Hannover Friedrich-Ebert-Straße,verkehrsnah,31,über EU-Grenzwert ab 2030
+30171,Hannover,Hannover Marienstraße,verkehrsnah,29,über EU-Grenzwert ab 2030
+30449,Hannover,Hannover Verkehr,verkehrsnah,28,über EU-Grenzwert ab 2030
+30449,Hannover,"Hannover Friedrich-Ebert-Straße 37/39, wohngebäudenah",verkehrsnah,26,über EU-Grenzwert ab 2030
+30449,Hannover,Hannover,Hintergrund,13,über WHO-Richtwert
+45527,Hattingen,Hattingen-Blankenstein,Hintergrund,12,über WHO-Richtwert
+69120,Heidelberg,Heidelberg,Hintergrund,13,über WHO-Richtwert
+74072,Heilbronn,Heilbronn Weinsberger Straße-Ost,verkehrsnah,27,über EU-Grenzwert ab 2030
+74076,Heilbronn,Heilbronn,Hintergrund,18,über WHO-Richtwert
+64646,Heppenheim,Heppenheim Lehrstraße,verkehrsnah,19,über WHO-Richtwert
+57562,Herdorf,Westerwald-Herdorf,Hintergrund,"4,2",WHO-Richtwert eingehalten
+44653,Herne,Herne Recklinghauser Straße 4/6,verkehrsnah,27,über EU-Grenzwert ab 2030
+31134,Hildesheim,Hildesheim Verkehr,verkehrsnah,27,über EU-Grenzwert ab 2030
+95030,Hof,Hof/LfU,Hintergrund,12,über WHO-Richtwert
+66978,Hortenkopf/Weissenberg,Pfälzerwald-Hortenkopf,Hintergrund,"3,4",WHO-Richtwert eingehalten
+07646,Hummelshain,Hummelshain,Hintergrund,3,WHO-Richtwert eingehalten
+50354,Hürth,Hürth,industrienah,15,über WHO-Richtwert
+85051,Ingolstadt,Ingolstadt/Münchener Str.,verkehrsnah,22,über EU-Grenzwert ab 2030
+25524,Itzehoe,Itzehoe Lindenstr.,verkehrsnah,23,über EU-Grenzwert ab 2030
+52445,Jackerath,Jackerath,industrienah,"9,5",WHO-Richtwert eingehalten
+07745,Jena,Jena Westbahnhofstr.,verkehrsnah,21,über EU-Grenzwert ab 2030
+07749,Jena,Jena Dammstr.,Hintergrund,12,über WHO-Richtwert
+21635,Jork,Altes Land,Hintergrund,10,WHO-Richtwert eingehalten
+63637,Jossgrund,Spessart,Hintergrund,"4,3",WHO-Richtwert eingehalten
+41363,Jüchen,Jüchen-Hochneukirch,industrienah,13,über WHO-Richtwert
+67659,Kaiserslautern,Kaiserslautern-Rathausplatz,Hintergrund,13,über WHO-Richtwert
+76133,Karlsruhe,Karlsruhe Reinhold-Frank-Straße,verkehrsnah,23,über EU-Grenzwert ab 2030
+76185,Karlsruhe,Karlsruhe-Nordwest,Hintergrund,14,über WHO-Richtwert
+34117,Kassel,Kassel Fünffensterstraße,verkehrsnah,25,über EU-Grenzwert ab 2030
+34117,Kassel,Kassel Mitte,Hintergrund,15,über WHO-Richtwert
+77694,Kehl,Kehl,Hintergrund,18,über WHO-Richtwert
+87439,Kempten (Allgäu),Kempten (Allgäu)/Westendstraße,Hintergrund,15,über WHO-Richtwert
+24113,Kiel,Kiel-Theodor-Heuss-Ring,verkehrsnah,31,über EU-Grenzwert ab 2030
+24143,Kiel,Kiel-Bahnhofstr. Verk.,verkehrsnah,24,über EU-Grenzwert ab 2030
+24106,Kiel,Kiel-Bremerskamp,Hintergrund,10,WHO-Richtwert eingehalten
+63839,Kleinwallstadt,Kleinwallstadt/Hofstetter Straße,Hintergrund,10,WHO-Richtwert eingehalten
+08248,Klingenthal,Klingenthal,Hintergrund,"8,4",WHO-Richtwert eingehalten
+38486,Klötze,Zartau/Waldstation,Hintergrund,"4,3",WHO-Richtwert eingehalten
+56068,Koblenz,Koblenz-Hohenfelder Straße,verkehrsnah,26,über EU-Grenzwert ab 2030
+56068,Koblenz,Koblenz-Bahnhofstr.,verkehrsnah,25,über EU-Grenzwert ab 2030
+56068,Koblenz,Koblenz-Hohenzollernstr.,verkehrsnah,25,über EU-Grenzwert ab 2030
+56068,Koblenz,Koblenz-Peter-Altmeier-Ufer,verkehrsnah,23,über EU-Grenzwert ab 2030
+56077,Koblenz,Koblenz-Charlottenstr.,verkehrsnah,23,über EU-Grenzwert ab 2030
+56068,Koblenz,Koblenz-Friedrich-Ebert-Ring,Hintergrund,22,über EU-Grenzwert ab 2030
+56068,Koblenz,Koblenz-Deuteches Eck,Hintergrund,19,über WHO-Richtwert
+56068,Koblenz,Koblenz-Mainzer Str.,Hintergrund,18,über WHO-Richtwert
+56068,Koblenz,Koblenz-Rheinanlagen,Hintergrund,17,über WHO-Richtwert
+56068,Koblenz,Koblenz-Jesuitenplatz,Hintergrund,17,über WHO-Richtwert
+56072,Koblenz-Metternich,Koblenz-Trierer Str.,verkehrsnah,19,über WHO-Richtwert
+56072,Koblenz-Rübenach,Koblenz-Rübenach,Hintergrund,17,über WHO-Richtwert
+78462,Konstanz,Konstanz,Hintergrund,14,über WHO-Richtwert
+47798,Krefeld,Krefeld Oranierring,verkehrsnah,27,über EU-Grenzwert ab 2030
+47809,Krefeld,Krefeld (Hafen),industrienah,22,über EU-Grenzwert ab 2030
+95326,Kulmbach,Kulmbach/Konrad-Adenauer-Straße,Hintergrund,14,über WHO-Richtwert
+50679,Köln,Köln Justinianstraße,verkehrsnah,29,über EU-Grenzwert ab 2030
+51065,Köln,Köln Clevischer Ring,verkehrsnah,29,über EU-Grenzwert ab 2030
+50667,Köln,Köln Neumarkt,verkehrsnah,28,über EU-Grenzwert ab 2030
+50668,Köln,Köln Turiner Straße,verkehrsnah,27,über EU-Grenzwert ab 2030
+51143,Köln,Köln Hauptstraße,verkehrsnah,27,über EU-Grenzwert ab 2030
+50939,Köln,Köln Luxemburger Straße,verkehrsnah,27,über EU-Grenzwert ab 2030
+50825,Köln,Köln Subbelrather Straße 262,verkehrsnah,27,über EU-Grenzwert ab 2030
+50667,Köln,Köln Hahnenstraße 45,verkehrsnah,26,über EU-Grenzwert ab 2030
+50674,Köln,Köln Luxemburger Straße 78,verkehrsnah,26,über EU-Grenzwert ab 2030
+50858,Köln,Köln-Weiden,verkehrsnah,25,über EU-Grenzwert ab 2030
+50739,Köln,Köln Lindweilerweg 144,verkehrsnah,23,über EU-Grenzwert ab 2030
+51069,Köln,Köln Dellbrücker Hauptstraße,verkehrsnah,22,über EU-Grenzwert ab 2030
+51067,Köln,Köln Bergisch Gladbacher Straße,verkehrsnah,22,über EU-Grenzwert ab 2030
+50996,Köln,Köln-Rodenkirchen,Hintergrund,18,über WHO-Richtwert
+50765,Köln,Köln-Chorweiler,Hintergrund,17,über WHO-Richtwert
+50997,Köln,Köln-Meschenich Brühler Landstraße,verkehrsnah,17,über WHO-Richtwert
+84028,Landshut,Landshut/Podewilsstraße,verkehrsnah,18,über WHO-Richtwert
+21481,Lauenburg,Lauenburg-Murjahnstraße,Hintergrund,"7,4",WHO-Richtwert eingehalten
+04109,Leipzig,Leipzig-Mitte,verkehrsnah,23,über EU-Grenzwert ab 2030
+04177,Leipzig,Leipzig Lützner Str.,verkehrsnah,19,über WHO-Richtwert
+04207,Leipzig,Leipzig-West,Hintergrund,10,WHO-Richtwert eingehalten
+55767,Leisel,Hunsrück-Leisel,Hintergrund,"3,4",WHO-Richtwert eingehalten
+06237,Leuna,Leuna,industrienah,"9,1",WHO-Richtwert eingehalten
+51377,Leverkusen,Leverkusen Gustav-Heinemann-Straße,verkehrsnah,27,über EU-Grenzwert ab 2030
+51373,Leverkusen,Leverkusen-Manfort,Hintergrund,18,über WHO-Richtwert
+04758,Liebschützberg,Liebschützberg,Hintergrund,"6,4",WHO-Richtwert eingehalten
+65549,Limburg,Limburg Schiede I,verkehrsnah,34,über EU-Grenzwert ab 2030
+65549,Limburg,Limburg Schiede,verkehrsnah,30,über EU-Grenzwert ab 2030
+65549,Limburg,Limburg Frankfurter Straße,verkehrsnah,27,über EU-Grenzwert ab 2030
+65549,Limburg,Limburg Schiede II,verkehrsnah,25,über EU-Grenzwert ab 2030
+63263,Limburg,Limburg Grabenstraße,verkehrsnah,23,über EU-Grenzwert ab 2030
+65549,Limburg,Limburg,Hintergrund,18,über WHO-Richtwert
+88131,Lindau (Bodensee),Lindau (Bodensee)/Friedrichshafener Straße,verkehrsnah,14,über WHO-Richtwert
+35440,Linden,Linden,Hintergrund,11,über WHO-Richtwert
+49809,Lingen,Emsland,Hintergrund,11,über WHO-Richtwert
+71634,Ludwigsburg,Ludwigsburg Schlossstraße,verkehrsnah,37,über EU-Grenzwert ab 2030
+71638,Ludwigsburg,Ludwigsburg Friedrichstraße,verkehrsnah,31,über EU-Grenzwert ab 2030
+71636,Ludwigsburg,Ludwigsburg,Hintergrund,16,über WHO-Richtwert
+67059,Ludwigshafen,Ludwigshafen-Heinigstr./Dörrhorststr.,verkehrsnah,30,über EU-Grenzwert ab 2030
+67059,Ludwigshafen,Ludwigshafen-Heinigstraße,verkehrsnah,27,über EU-Grenzwert ab 2030
+67059,Ludwigshafen,Ludwigshafen-Kaiser-Wilhelmstr.,verkehrsnah,25,über EU-Grenzwert ab 2030
+67059,Ludwigshafen,Ludwigshafen-Heinigstr./Wredestr.,verkehrsnah,24,über EU-Grenzwert ab 2030
+67065,Ludwigshafen,Ludwigshafen-Mundenheim,industrienah,21,über EU-Grenzwert ab 2030
+67069,Ludwigshafen,Ludwigshafen-Oppau,Hintergrund,17,über WHO-Richtwert
+06886,Lutherstadt Wittenberg,Wittenberg/Dessauer Strasse,verkehrsnah,16,über WHO-Richtwert
+23558,Lübeck,Lübeck Moislinger Allee,verkehrsnah,18,über WHO-Richtwert
+23562,Lübeck,Lübeck-St. Jürgen,Hintergrund,"9,2",WHO-Richtwert eingehalten
+29439,Lüchow,Wendland,Hintergrund,"8,1",WHO-Richtwert eingehalten
+58507,Lüdenscheid,Lüdenscheid Lennestraße,verkehrsnah,26,über EU-Grenzwert ab 2030
+29394,Lüder-Langenbrügge,Waldhof,Hintergrund,"4,5",WHO-Richtwert eingehalten
+21337,Lüneburg,Lüneburger Heide,Hintergrund,11,über WHO-Richtwert
+44532,Lünen,Lünen-Niederaden,Hintergrund,16,über WHO-Richtwert
+39104,Magdeburg,Magdeburg City-Tunnel,verkehrsnah,24,über EU-Grenzwert ab 2030
+39104,Magdeburg,Magdeburg Schleinufer,verkehrsnah,23,über EU-Grenzwert ab 2030
+39104,Magdeburg,Magdeburg/Guericke-Stra.,verkehrsnah,16,über WHO-Richtwert
+39108,Magdeburg,Magdeburg/West,Hintergrund,12,über WHO-Richtwert
+15831,Mahlow,Blankenfelde-Mahlow,Hintergrund,11,über WHO-Richtwert
+55116,Mainz,Mainz-Parcusstraße,verkehrsnah,32,über EU-Grenzwert ab 2030
+55116,Mainz,Mainz-Rheinstraße 24,verkehrsnah,32,über EU-Grenzwert ab 2030
+55116,Mainz,Mainz-Bahnhofstr.,verkehrsnah,30,über EU-Grenzwert ab 2030
+55116,Mainz,Mainz-Rheinallee (Stadtbibliothek),verkehrsnah,30,über EU-Grenzwert ab 2030
+55116,Mainz,Mainz-Rheinstr. (Rheingoldhalle),verkehrsnah,30,über EU-Grenzwert ab 2030
+55118,Mainz,Mainz-Kaiserstr./Rheinallee,verkehrsnah,29,über EU-Grenzwert ab 2030
+55118,Mainz,Mainz-Rheinallee (LfU),verkehrsnah,29,über EU-Grenzwert ab 2030
+55116,Mainz,Mainz-Rheinstr. (Stadtmauer),verkehrsnah,29,über EU-Grenzwert ab 2030
+55116,Mainz,Mainz-Rheinstr. (DB Cargo),verkehrsnah,28,über EU-Grenzwert ab 2030
+55116,Mainz,Mainz-Rheinstr./Dagobertstr.,verkehrsnah,28,über EU-Grenzwert ab 2030
+55116,Mainz,Mainz-Neubrunnenplatz,verkehrsnah,26,über EU-Grenzwert ab 2030
+55118,Mainz,Mainz-Rheinallee,verkehrsnah,25,über EU-Grenzwert ab 2030
+55116,Mainz,Mainz-Große Langgasse,verkehrsnah,25,über EU-Grenzwert ab 2030
+55116,Mainz,Mainz-Rheinallee/Parkh.,verkehrsnah,25,über EU-Grenzwert ab 2030
+55116,Mainz,Mainz-Boppstr.,verkehrsnah,24,über EU-Grenzwert ab 2030
+55116,Mainz,Mainz-Große Bleiche,verkehrsnah,24,über EU-Grenzwert ab 2030
+55116,Mainz,Mainz-Große Bleiche (Landtag),verkehrsnah,24,über EU-Grenzwert ab 2030
+55116,Mainz,Mainz-Windmühlenstr.,Hintergrund,24,über EU-Grenzwert ab 2030
+55118,Mainz,Mainz-Schillerstr.,verkehrsnah,24,über EU-Grenzwert ab 2030
+55116,Mainz,Mainz-Bauhofstr. (FM),verkehrsnah,23,über EU-Grenzwert ab 2030
+55131,Mainz,Mainz-Fichteplatz,verkehrsnah,22,über EU-Grenzwert ab 2030
+55116,Mainz,Mainz-Zitadelle,Hintergrund,21,über EU-Grenzwert ab 2030
+55118,Mainz,Mainz-Feldbergplatz,Hintergrund,21,über EU-Grenzwert ab 2030
+55116,Mainz,Mainz-Leibnizstr.,Hintergrund,20,über WHO-Richtwert
+55118,Mainz,Mainz-Adenauer Ufer,Hintergrund,20,über WHO-Richtwert
+55120,Mainz,Mainz-Mombach,Hintergrund,16,über WHO-Richtwert
+68161,Mannheim,Mannheim Friedrichsring,verkehrsnah,28,über EU-Grenzwert ab 2030
+68307,Mannheim,Mannheim-Nord,Hintergrund,16,über WHO-Richtwert
+35037,Marburg,Marburg Bahnhofstraße,verkehrsnah,26,über EU-Grenzwert ab 2030
+35037,Marburg,Marburg Universitätsstraße I,verkehrsnah,23,über EU-Grenzwert ab 2030
+35037,Marburg,Marburg Universitätsstraße,verkehrsnah,22,über EU-Grenzwert ab 2030
+35037,Marburg,Marburg,Hintergrund,15,über WHO-Richtwert
+56727,Mayen,Mayen,verkehrsnah,18,über WHO-Richtwert
+84561,Mehring,Mehring/Sportplatz,Hintergrund,12,über WHO-Richtwert
+17321,Mewegen,Löcknitz,Hintergrund,"4,6",WHO-Richtwert eingehalten
+64720,Michelstadt,Michelstadt,Hintergrund,13,über WHO-Richtwert
+17209,"Minzow, OT Woldzegarten",Leizen,Hintergrund,"4,4",WHO-Richtwert eingehalten
+41069,Mönchengladbach,Mönchengladbach Aachener Straße 426/428,verkehrsnah,23,über EU-Grenzwert ab 2030
+41236,Mönchengladbach,Mönchengladbach Friedrich-Ebert-Straße,verkehrsnah,20,über WHO-Richtwert
+41239,Mönchengladbach,Mönchengladbach-Rheydt,Hintergrund,16,über WHO-Richtwert
+75417,Mühlacker,Mühlacker Stuttgarter Straße,verkehrsnah,26,über EU-Grenzwert ab 2030
+99974,Mühlhausen,Mühlhausen Petristeinweg,verkehrsnah,25,über EU-Grenzwert ab 2030
+99974,Mühlhausen,Mühlhausen Wanfrieder Str,verkehrsnah,15,über WHO-Richtwert
+99974,Mühlhausen,Mühlhausen Bastmarkt,Hintergrund,11,über WHO-Richtwert
+45473,Mülheim,Mülheim Aktienstraße,verkehrsnah,27,über EU-Grenzwert ab 2030
+45476,Mülheim,Mülheim-Styrum,Hintergrund,19,über WHO-Richtwert
+80637,München,München/Landshuter Allee,verkehrsnah,38,über EU-Grenzwert ab 2030
+80335,München,München/Stachus,verkehrsnah,25,über EU-Grenzwert ab 2030
+80335,München,München/Lothstraße,Hintergrund,18,über WHO-Richtwert
+80999,München,München/Allach,Hintergrund,17,über WHO-Richtwert
+81929,"München, Stadtteil Johanneskirchen",München/Johanneskirchen,Hintergrund,14,über WHO-Richtwert
+48151,Münster,Münster Weseler Straße,verkehrsnah,17,über WHO-Richtwert
+48151,Münster,Münster-Geist,Hintergrund,13,über WHO-Richtwert
+79244,Münstertal,Schwarzwald-Süd,Hintergrund,"2,6",WHO-Richtwert eingehalten
+14641,Nauen,Nauen,Hintergrund,"8,7",WHO-Richtwert eingehalten
+57271,Netphen,Netphen Rothaargebirge,Hintergrund,"3,6",WHO-Richtwert eingehalten
+41334,Nettetal,Nettetal-Kaldenkirchen,Hintergrund,15,über WHO-Richtwert
+08491,Netzschkau OT Brockau,Brockau,Hintergrund,7,WHO-Richtwert eingehalten
+15913,Neu Zauche,Spreewald,Hintergrund,"5,7",WHO-Richtwert eingehalten
+89231,Neu-Ulm,Neu-Ulm/Gabelsbergerstraße,Hintergrund,19,über WHO-Richtwert
+17033,Neubrandenburg,Neubrandenburg Woldegker Straße,verkehrsnah,15,über WHO-Richtwert
+17033,Neubrandenburg,Neubrandenburg Südstadt,Hintergrund,6,WHO-Richtwert eingehalten
+79395,Neuenburg,Neuenburg,Hintergrund,13,über WHO-Richtwert
+16775,Neuglobsow,Neuglobsow,Hintergrund,"2,5",WHO-Richtwert eingehalten
+98724,Neuhaus,Neuhaus,Hintergrund,"4,2",WHO-Richtwert eingehalten
+09544,Neuhausen,Schwartenberg,Hintergrund,"5,5",WHO-Richtwert eingehalten
+56410,Neuhäusel,Westerwald-Neuhäusel,Hintergrund,"4,7",WHO-Richtwert eingehalten
+24534,Neumünster,Neumünster-Feldstraße,verkehrsnah,23,über EU-Grenzwert ab 2030
+16816,Neuruppin,Neuruppin,Hintergrund,10,WHO-Richtwert eingehalten
+41460,Neuss,Neuss Krefelder Straße,verkehrsnah,29,über EU-Grenzwert ab 2030
+41460,Neuss,Neuss Batteriestraße,verkehrsnah,27,über EU-Grenzwert ab 2030
+41460,Neuss,Neuss Friedrichstraße 29,verkehrsnah,25,über EU-Grenzwert ab 2030
+91413,Neustadt a.d. Aisch,Neustadt a.d. Aisch/An der Weißen Marter,Hintergrund,11,über WHO-Richtwert
+93333,"Neustadt a.d. Donau, Gde.teil Eining",Neustadt a.d. Donau/Eining,Hintergrund,"7,5",WHO-Richtwert eingehalten
+56564,Neuwied,Neuwied-Hermannstraße,verkehrsnah,21,über EU-Grenzwert ab 2030
+56564,Neuwied,Neuwied-Hafenstraße,Hintergrund,16,über WHO-Richtwert
+26548,Norderney,Ostfries. Inseln,Hintergrund,"6,3",WHO-Richtwert eingehalten
+22848,Norderstedt,Norderstedt,verkehrsnah,24,über EU-Grenzwert ab 2030
+99734,Nordhausen,Nordhausen,Hintergrund,12,über WHO-Richtwert
+90478,Nürnberg,Nürnberg/Bahnhof,verkehrsnah,26,über EU-Grenzwert ab 2030
+90439,Nürnberg,Nürnberg/Von-der-Tann-Straße,verkehrsnah,26,über EU-Grenzwert ab 2030
+90429,"Nürnberg, Stadtteil Muggenhof",Nürnberg/Muggenhof,Hintergrund,20,über WHO-Richtwert
+83080,Oberaudorf,Oberaudorf/Inntal-Autobahn,verkehrsnah,18,über WHO-Richtwert
+46045,Oberhausen,Oberhausen Mülheimer Straße 117,verkehrsnah,31,über EU-Grenzwert ab 2030
+46045,Oberhausen,Oberhausen Mülheimer Straße 116,verkehrsnah,30,über EU-Grenzwert ab 2030
+46049,Oberhausen,Oberhausen Duisburger Straße,verkehrsnah,27,über EU-Grenzwert ab 2030
+79254,Oberried-Hofsgrund,Schauinsland,Hintergrund,"1,2",WHO-Richtwert eingehalten
+86732,Oettingen,Oettingen/Goethestraße,Hintergrund,12,über WHO-Richtwert
+63071,Offenbach,Offenbach Untere Grenzstraße I,verkehrsnah,31,über EU-Grenzwert ab 2030
+63065,Offenbach,Offenbach Mainstraße,verkehrsnah,29,über EU-Grenzwert ab 2030
+63075,Offenbach,Offenbach Untere Grenzstraße,verkehrsnah,26,über EU-Grenzwert ab 2030
+26122,Oldenburg,Oldenburg Heiligengeistwall,verkehrsnah,28,über EU-Grenzwert ab 2030
+16515,Oranienburg,"Oranienburg, Bernauer Str.",verkehrsnah,20,über WHO-Richtwert
+49080,Osnabrück,Osnabrück-Verkehr,verkehrsnah,28,über EU-Grenzwert ab 2030
+49074,Osnabrück,Osnabrück Neuer Graben,verkehrsnah,27,über EU-Grenzwert ab 2030
+49082,Osnabrück,Osnabrück,Hintergrund,13,über WHO-Richtwert
+66564,Ottweiler,Ottweiler,verkehrsnah,18,über WHO-Richtwert
+51491,Overath,Overath Hauptstraße 55,verkehrsnah,25,über EU-Grenzwert ab 2030
+33102,Paderborn,Paderborn Friedrichstraße 29,verkehrsnah,26,über EU-Grenzwert ab 2030
+33102,Paderborn,Paderborn Bahnhofstraße,verkehrsnah,25,über EU-Grenzwert ab 2030
+33104,Paderborn,Paderborn-Schloss Neuhaus,verkehrsnah,24,über EU-Grenzwert ab 2030
+94034,Passau,Passau/Angerstr.,verkehrsnah,29,über EU-Grenzwert ab 2030
+94036,Passau,Passau/Stelzhamerstraße,Hintergrund,20,über WHO-Richtwert
+75172,Pforzheim,Pforzheim Luisenstraße,verkehrsnah,36,über EU-Grenzwert ab 2030
+75175,Pforzheim,Pforzheim St.-Georgen-Steige,verkehrsnah,33,über EU-Grenzwert ab 2030
+75179,Pforzheim,Pforzheim,Hintergrund,17,über WHO-Richtwert
+66955,Pirmasens,Pirmasens-Innenstadt,Hintergrund,11,über WHO-Richtwert
+08527,Plauen,Plauen-Süd,verkehrsnah,14,über WHO-Richtwert
+14471,Potsdam,"Potsdam, Zeppelinstr.",verkehrsnah,20,über WHO-Richtwert
+14467,Potsdam,Potsdam-Zentrum,Hintergrund,12,über WHO-Richtwert
+14476,Potsdam,"Potsdam, Groß Glienicke",Hintergrund,"9,4",WHO-Richtwert eingehalten
+14482,Potsdam-Babelsberg,"Potsdam, Großbeerenstr.",verkehrsnah,24,über EU-Grenzwert ab 2030
+01445,Radebeul,Radebeul-Wahnsdorf,Hintergrund,"9,3",WHO-Richtwert eingehalten
+40880,Ratingen,Ratingen-Tiefenbroich,Hintergrund,17,über WHO-Richtwert
+65479,Raunheim,Raunheim,Hintergrund,20,über WHO-Richtwert
+45663,Recklinghausen,Recklinghausen Bochumer Straße,verkehrsnah,24,über EU-Grenzwert ab 2030
+93047,Regensburg,Regensburg/Rathaus,verkehrsnah,25,über EU-Grenzwert ab 2030
+66780,Rehlingen-Siersburg,Biringen,Hintergrund,"5,1",WHO-Richtwert eingehalten
+24768,Rendsburg,Rendsburg-Materialhofstraße,verkehrsnah,26,über EU-Grenzwert ab 2030
+72764,Reutlingen,Reutlingen Lederstraße-Ost,verkehrsnah,27,über EU-Grenzwert ab 2030
+72762,Reutlingen,Reutlingen,Hintergrund,16,über WHO-Richtwert
+64560,Riedstadt,Riedstadt,Hintergrund,12,über WHO-Richtwert
+31737,Rinteln,Weserbergland,Hintergrund,"9,7",WHO-Richtwert eingehalten
+18055,Rostock,Rostock Am Strande,verkehrsnah,22,über EU-Grenzwert ab 2030
+18069,Rostock,Rostock-Holbeinplatz,verkehrsnah,13,über WHO-Richtwert
+18119,Rostock - Warnemünde,Rostock-Hohe Düne,industrienah,12,über WHO-Richtwert
+18146,Rostock-Stuthof,Rostock-Stuthof,Hintergrund,"6,9",WHO-Richtwert eingehalten
+18119,Rostock-Warnemünde,Rostock-Warnemünde,Hintergrund,"9,1",WHO-Richtwert eingehalten
+06862,Roßlau,Dessau/Roßlau,verkehrsnah,11,über WHO-Richtwert
+24601,Ruhwinkel,Bornhöved,Hintergrund,"6,2",WHO-Richtwert eingehalten
+65428,Rüsselsheim,Rüsselsheim Rugby-Ring,verkehrsnah,25,über EU-Grenzwert ab 2030
+93342,Saal a.d. Donau,Saal a.d. Donau/Regensburger Straße,Hintergrund,13,über WHO-Richtwert
+07318,Saalfeld,Saalfeld Friedens,verkehrsnah,16,über WHO-Richtwert
+66121,Saarbrücken,Saarbrücken-Verkehr,verkehrsnah,22,über EU-Grenzwert ab 2030
+66117,Saarbrücken,Saarbrücken-City,Hintergrund,19,über WHO-Richtwert
+66121,Saarbrücken,Saarbrücken-Eschberg,Hintergrund,"9,7",WHO-Richtwert eingehalten
+66740,Saarlouis,Saarlouis-Fraulautern,Hintergrund,13,über WHO-Richtwert
+38239,Salzgitter,Salzgitter-Drütte,industrienah,11,über WHO-Richtwert
+94568,Sankt Oswald,Forellenbach,Hintergrund,"3,2",WHO-Richtwert eingehalten
+38879,Schierke,Brocken,Hintergrund,"2,4",WHO-Richtwert eingehalten
+78713,Schramberg,Schramberg Oberndorfer Straße,verkehrsnah,20,über WHO-Richtwert
+91126,Schwabach,Schwabach/Angerstraße,Hintergrund,16,über WHO-Richtwert
+92421,Schwandorf,Schwandorf/Wackersdorfer Straße,Hintergrund,13,über WHO-Richtwert
+16303,Schwedt/Oder,Schwedt (Oder),industrienah,"8,3",WHO-Richtwert eingehalten
+97421,Schweinfurt,Schweinfurt/Obertor,Hintergrund,15,über WHO-Richtwert
+19053,Schwerin,Schwerin Obotr. West,verkehrsnah,16,über WHO-Richtwert
+58239,Schwerte,Schwerte,Hintergrund,14,über WHO-Richtwert
+74523,Schwäbisch Hall,Schwäbisch Hall,Hintergrund,14,über WHO-Richtwert
+52152,Simmerath,Simmerath (Eifel),Hintergrund,"4,6",WHO-Richtwert eingehalten
+59494,Soest,Soest-Ost,Hintergrund,"8,8",WHO-Richtwert eingehalten
+42719,Solingen,Solingen-Wald,Hintergrund,13,über WHO-Richtwert
+99706,Sondershausen,Possen,Hintergrund,"3,5",WHO-Richtwert eingehalten
+67346,Speyer,Speyer-Bahnhofstraße,verkehrsnah,21,über EU-Grenzwert ab 2030
+67346,Speyer,Speyer-Nord,Hintergrund,19,über WHO-Richtwert
+03130,Spremberg,Spremberg,Hintergrund,"7,2",WHO-Richtwert eingehalten
+02906,Sproitz,Niesky,Hintergrund,4,WHO-Richtwert eingehalten
+39576,Stendal,Stendal Stadtsee,Hintergrund,"7,6",WHO-Richtwert eingehalten
+18435,Stralsund,Stralsund-Knieperdamm,verkehrsnah,11,über WHO-Richtwert
+70190,Stuttgart,Stuttgart Am Neckartor,verkehrsnah,34,über EU-Grenzwert ab 2030
+70188,Stuttgart,Stuttgart Talstraße,verkehrsnah,31,über EU-Grenzwert ab 2030
+70184,Stuttgart,Stuttgart Hohenheimer Straße,verkehrsnah,29,über EU-Grenzwert ab 2030
+70187,Stuttgart,Stuttgart Hauptstätter Straße,verkehrsnah,28,über EU-Grenzwert ab 2030
+70173,Stuttgart,Stuttgart Arnulf-Klett-Platz,verkehrsnah,27,über EU-Grenzwert ab 2030
+70374,Stuttgart,Stuttgart-Bad Cannstatt,Hintergrund,18,über WHO-Richtwert
+98527,Suhl,Suhl Dr.Th.-Neubauer-Str.,verkehrsnah,19,über WHO-Richtwert
+98527,Suhl,Suhl F.-König-Str,verkehrsnah,15,über WHO-Richtwert
+97941,Tauberbischofsheim,Tauberbischofsheim,Hintergrund,"8,9",WHO-Richtwert eingehalten
+93464,"Tiefenbach, Gde.teil Altenschneeberg",Tiefenbach/Altenschneeberg,Hintergrund,"4,6",WHO-Richtwert eingehalten
+54290,Trier,Trier Kaiserstraße,verkehrsnah,23,über EU-Grenzwert ab 2030
+54290,Trier,Trier-Ostallee,verkehrsnah,18,über WHO-Richtwert
+54293,Trier,Trier-Pfalzel,Hintergrund,11,über WHO-Richtwert
+83308,Trostberg,Trostberg/Schwimmbadstraße,Hintergrund,13,über WHO-Richtwert
+72074,Tübingen,Tübingen Mühlstraße,verkehrsnah,25,über EU-Grenzwert ab 2030
+72072,Tübingen,Tübingen,Hintergrund,14,über WHO-Richtwert
+89077,Ulm,Ulm,Hintergrund,16,über WHO-Richtwert
+59425,Unna,Unna-Königsborn,Hintergrund,14,über WHO-Richtwert
+37170,"Uslar, OT Schönhagen",Solling-Süd,Hintergrund,"5,6",WHO-Richtwert eingehalten
+78050,Villingen-Schwenningen,Villingen-Schwenningen,Hintergrund,10,WHO-Richtwert eingehalten
+66333,Völklingen,Völklingen-City Stadionstr.,Hintergrund,11,über WHO-Richtwert
+29664,Walsrode,Allertal,Hintergrund,"8,7",WHO-Richtwert eingehalten
+59581,Warstein,Warstein,industrienah,"7,6",WHO-Richtwert eingehalten
+54597,Wascheid,Westeifel Wascheid,Hintergrund,"2,7",WHO-Richtwert eingehalten
+36129,Wasserkuppe,Wasserkuppe,Hintergrund,"2,6",WHO-Richtwert eingehalten
+92637,Weiden i.d.OPf.,Weiden i.d.OPf./Nikolaistraße,Hintergrund,19,über WHO-Richtwert
+79576,Weil am Rhein,Weil am Rhein,Hintergrund,11,über WHO-Richtwert
+99425,Weimar,Weimar Jenaer Str.,verkehrsnah,21,über EU-Grenzwert ab 2030
+99423,Weimar,Weimar Steubenstr.,verkehrsnah,17,über WHO-Richtwert
+99423,Weimar,Weimar Schwanseestr.,Hintergrund,12,über WHO-Richtwert
+06667,Weißenfels,Weißenfels/Am Krug,verkehrsnah,10,WHO-Richtwert eingehalten
+38855,Wernigerode,Wernigerode/Bahnhof,Hintergrund,"9,2",WHO-Richtwert eingehalten
+46485,Wesel,Wesel-Obrighoven,Hintergrund,13,über WHO-Richtwert
+25980,Westerland,Westerland,Hintergrund,"3,8",WHO-Richtwert eingehalten
+35576,Wetzlar,Wetzlar,Hintergrund,20,über WHO-Richtwert
+35586,Wetzlar,Wetzlar Linsenbergstraße,Hintergrund,15,über WHO-Richtwert
+65185,Wiesbaden,Wiesbaden Ringkirche,verkehrsnah,27,über EU-Grenzwert ab 2030
+65187,Wiesbaden,Wiesbaden Schiersteiner Straße,verkehrsnah,26,über EU-Grenzwert ab 2030
+65203,Wiesbaden,Wiesbaden Süd,Hintergrund,19,über WHO-Richtwert
+69168,Wiesloch,Wiesloch,Hintergrund,10,WHO-Richtwert eingehalten
+15745,Wildau,Wildau,Hintergrund,12,über WHO-Richtwert
+26388,Wilhelmshaven,Jadebusen,Hintergrund,"8,7",WHO-Richtwert eingehalten
+23970,Wismar,Wismar,Hintergrund,11,über WHO-Richtwert
+06886,Wittenberg,Wittenberg/Bahnstrasse,Hintergrund,"7,7",WHO-Richtwert eingehalten
+19322,Wittenberge,Wittenberge,Hintergrund,"7,1",WHO-Richtwert eingehalten
+34298,Witzenhausen/Wald,Witzenhausen/Wald,Hintergrund,"3,6",WHO-Richtwert eingehalten
+38440,Wolfsburg,Wolfsburg Heßlinger Straße,verkehrsnah,22,über EU-Grenzwert ab 2030
+38448,Wolfsburg,Wolfsburg,Hintergrund,11,über WHO-Richtwert
+67547,Worms,Worms-Hagenstraße,verkehrsnah,19,über WHO-Richtwert
+42107,Wuppertal,Wuppertal Gathe,verkehrsnah,31,über EU-Grenzwert ab 2030
+42389,Wuppertal,Wuppertal-Langerfeld,Hintergrund,15,über WHO-Richtwert
+76744,Wörth,Wörth-Marktplatz,Hintergrund,12,über WHO-Richtwert
+97074,Würzburg,Würzburg/Stadtring Süd,verkehrsnah,21,über EU-Grenzwert ab 2030
+34289,Zierenberg,Zierenberg,Hintergrund,"4,8",WHO-Richtwert eingehalten
+18374,Zingst,Zingst,Hintergrund,"3,6",WHO-Richtwert eingehalten
+01773,Zinnwald,Zinnwald,Hintergrund,"5,3",WHO-Richtwert eingehalten
+02763,Zittau,Zittau-Ost,Hintergrund,"9,8",WHO-Richtwert eingehalten
+82475,Zugspitze,Zugspitze Schneefernerhaus,Hintergrund,"0,36",WHO-Richtwert eingehalten
+08056,Zwickau,Zwickau-Werdauer Str.,verkehrsnah,17,über WHO-Richtwert
