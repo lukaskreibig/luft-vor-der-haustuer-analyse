@@ -81,9 +81,9 @@ def main() -> None:
     # ── Karte und Tabelle: 2025, mit Standortangaben ────────────────
     rows = []
     for sid, value in values[2025].items():
-        s = stations.get(sid)
-        if not s:
-            continue
+        if sid not in stations:
+            raise SystemExit(f"Messstelle {sid} hat einen Jahreswert, aber keine Stammdaten.")
+        s = stations[sid]
         rows.append({
             "name": s[S_NAME], "city": s[S_CITY], "lat": s[S_LAT], "lon": s[S_LON],
             "typ": TYP.get(s[S_TYPE], s[S_TYPE]),
@@ -117,20 +117,21 @@ def main() -> None:
     print("  Höchstwerte 2025: " + ", ".join(f"{r['city']} {r['value']:g}" for r in rows[:3]))
     print("  Niedrigste 2025: " + ", ".join(f"{r['city']} {r['value']:g}" for r in rows[-3:]))
 
-    # ── Die Falle, die diese Auswertung vermeidet ───────────────────
-    meta_path = RAW / "uba-meta.json"
-    if meta_path.exists():
-        meta = json.loads(meta_path.read_text())["stations"]
+    # ── Der Fallstrick in den Stammdaten (siehe README) ─────────────
+    print("\nStammdaten: Wie viele Messstellen mit Jahreswert 2025 kennt der Endpunkt /meta?")
+    for use in ("measure", "annualbalance"):
+        meta = json.loads((RAW / f"meta-{use}.json").read_text(encoding="utf-8"))["stations"]
         drin = [x for s, x in values[2025].items() if s in meta]
-        raus = [x for s, x in values[2025].items() if s not in meta]
-        typ_raus = [stations[s][S_TYPE] for s in values[2025] if s not in meta and s in stations]
-        print("\nWarum /stations und nicht /meta (siehe README):")
-        print(f"  /meta enthält {len(drin)} der {len(values[2025])} Messstellen von 2025")
-        print(f"  die fehlenden {len(raus)} sind zu "
-              f"{100 * sum(1 for t in typ_raus if t == 'Verkehr') / max(len(typ_raus), 1):.0f} % verkehrsnah, "
-              f"Mittel {statistics.mean(raus):.1f} gegenüber {statistics.mean(drin):.1f} µg/m³")
-        print(f"  auf /meta aufgebaut fehlten {sum(1 for x in raus if x > EU_2030)} der "
-              f"{sum(1 for x in v25 if x > EU_2030)} Überschreitungen des 2030er-Grenzwerts")
+        raus = {s: x for s, x in values[2025].items() if s not in meta}
+        print(f"  use={use}: {len(drin)} von {len(values[2025])}")
+        if raus:
+            verkehr = sum(1 for s in raus if stations[s][S_TYPE] == "Verkehr")
+            print(f"    es fehlen {len(raus)}, davon {100 * verkehr / len(raus):.0f} % verkehrsnah, "
+                  f"Mittel {statistics.mean(raus.values()):.1f} gegenüber {statistics.mean(drin):.1f} µg/m³")
+            print(f"    darunter {sum(1 for x in raus.values() if x > EU_2030)} der "
+                  f"{sum(1 for x in v25 if x > EU_2030)} Messstellen über {EU_2030} µg/m³")
+            print(f"    2016 blieben {sum(1 for s, x in values[2016].items() if s in meta and x > EU_HEUTE)} "
+                  f"von {sum(1 for x in v16 if x > EU_HEUTE)} über {EU_HEUTE} µg/m³")
 
 
 if __name__ == "__main__":

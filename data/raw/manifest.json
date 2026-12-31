@@ -1,0 +1,93 @@
+{
+  "stations-all.json": {
+    "url": "https://luftdaten.umweltbundesamt.de/api/air-data/v4/stations/json?lang=de",
+    "abgerufen": "2026-12-31T21:56:18+00:00",
+    "eintraege": 2407,
+    "sha256": "c2bf2293daf956d160a383b77a0deb26696e068021d3a4fd9ef3160b7d58555a",
+    "sha256_ohne_abrufzeit": "df4c171c656f80a151c1c17276f8b16ea402a41a48fc732a00a7715c43248168"
+  },
+  "meta-measure.json": {
+    "url": "https://luftdaten.umweltbundesamt.de/api/air-data/v4/meta/json?use=measure&lang=de&date_from=2025-01-01&date_to=2025-12-31&time_from=1&time_to=24",
+    "abgerufen": "2026-12-31T21:56:25+00:00",
+    "eintraege": 445,
+    "sha256": "ae14d03ee7bc3043189a59c67b309f7b529ba375a2f8c4ffde93578214f9727b",
+    "sha256_ohne_abrufzeit": "7567d428a4d8e3b8fa64bc7597219f81d7aa245bc3eb6eb91b3c7e8776be0058"
+  },
+  "meta-annualbalance.json": {
+    "url": "https://luftdaten.umweltbundesamt.de/api/air-data/v4/meta/json?use=annualbalance&lang=de",
+    "abgerufen": "2026-12-31T21:56:25+00:00",
+    "eintraege": 1231,
+    "sha256": "8b2cbb5324c552463268dd8257605700e32af7a61a1087e1d5b29be8c2ec175e",
+    "sha256_ohne_abrufzeit": "c521804f1f0dae1ae387a0ae1697321b7cbbe377f47e060f95f37383ba83fe7c"
+  },
+  "no2-2016.json": {
+    "url": "https://luftdaten.umweltbundesamt.de/api/air-data/v4/annualbalances/json?component=5&scope=2&year=2016&lang=de",
+    "abgerufen": "2026-12-31T21:56:26+00:00",
+    "eintraege": 519,
+    "sha256": "a44e7d0fdb1af975b0169a9d32af0379f663b6f05bf157654fdb9e58b71c39e8",
+    "sha256_ohne_abrufzeit": "58d945b1289aff94e47ab1f2d1d6fe647efc009e0aa882c7b14a6db022bb9198"
+  },
+  "no2-2017.json": {
+    "url": "https://luftdaten.umweltbundesamt.de/api/air-data/v4/annualbalances/json?component=5&scope=2&year=2017&lang=de",
+    "abgerufen": "2026-12-31T21:56:27+00:00",
+    "eintraege": 526,
+    "sha256": "178d5eb4e7bf36f877b6fb35ca664d521fa631a9dea81d4c97ad89c746be0676",
+    "sha256_ohne_abrufzeit": "1c56b258d292778d797d808ebc65255e4c2b97ae9f7168e220cf502ba76fc0c2"
+  },
+  "no2-2018.json": {
+    "url": "https://luftdaten.umweltbundesamt.de/api/air-data/v4/annualbalances/json?component=5&scope=2&year=2018&lang=de",
+    "abgerufen": "2026-12-31T21:56:27+00:00",
+    "eintraege": 536,
+    "sha256": "d1e52644b53eccd48da92c23a202424c8b873fa457a5dc81719a9139d1c56fe8",
+    "sha256_ohne_abrufzeit": "84bd946aacc9e1fb5fa8d39becf912856ba094a7136d1d21f01a81420ee2848e"
+  },
+  "no2-2019.json": {
+    "url": "https://luftdaten.umweltbundesamt.de/api/air-data/v4/annualbalances/json?component=5&scope=2&year=2019&lang=de",
+    "abgerufen": "2026-12-31T21:56:28+00:00",
+    "eintraege": 531,
+    "sha256": "29ff2d118804e06707c9e5b113d89cbd8e674aa1a2075ee053499351a4b440b3",
+    "sha256_ohne_abrufzeit": "262d94884b4d4da5c9fc1e30e8719c35e66ad3151bc7720c2a23be9b7f548929"
+  },
+  "no2-2020.json": {
+    "url": "https://luftdaten.umweltbundesamt.de/api/air-data/v4/annualbalances/json?component=5&scope=2&year=2020&lang=de",
+    "abgerufen": "2026-12-31T21:56:28+00:00",
+    "eintraege": 534,
+    "sha256": "e4519b23e01964087d5095f9d248fbe5339392c4a62a87965b5ef6ec26b785ca",
+    "sha256_ohne_abrufzeit": "2f497be44d4a16dca813bb44a20c6d71ef7643392747b72a286a97be5dfad0f5"
+  },
+  "no2-2021.json": {
+    "url": "https://luftdaten.umweltbundesamt.de/api/air-data/v4/annualbalances/json?component=5&scope=2&year=2021&lang=de",
+    "abgerufen": "2026-12-31T21:56:30+00:00",
+    "eintraege": 598,
+    "sha256": "38549f31b2d0dc4cdb1e05cc302e89853b2d2db6085f850ad71d2644bdeae930",
+    "sha256_ohne_abrufzeit": "101361d31ac6bedf76c23b29a1c1e44a98efe410f9241672799e3442f4761198"
+  },
+  "no2-2022.json": {
+    "url": "https://luftdaten.umweltbundesamt.de/api/air-data/v4/annualbalances/json?component=5&scope=2&year=2022&lang=de",
+    "abgerufen": "2026-12-31T21:56:31+00:00",
+    "eintraege": 587,
+    "sha256": "cef476906ffd54c0231a35df0eaddc37478c84d18a8caa50bd438c68c34c0ab0",
+    "sha256_ohne_abrufzeit": "3c2af7cb1085abfb4c783730c40c36f92417ffe5beb5aeb05906378e960202c6"
+  },
+  "no2-2023.json": {
+    "url": "https://luftdaten.umweltbundesamt.de/api/air-data/v4/annualbalances/json?component=5&scope=2&year=2023&lang=de",
+    "abgerufen": "2026-12-31T21:56:32+00:00",
+    "eintraege": 579,
+    "sha256": "42fa41cd15a92460ba48532738868fde6a87d322d73a8a765a992c2912bfa70a",
+    "sha256_ohne_abrufzeit": "74912538bee26420b3db4a97837a2ec8b089023c90f27b5021d25c9cfa010db8"
+  },
+  "no2-2024.json": {
+    "url": "https://luftdaten.umweltbundesamt.de/api/air-data/v4/annualbalances/json?component=5&scope=2&year=2024&lang=de",
+    "abgerufen": "2026-12-31T21:56:32+00:00",
+    "eintraege": 570,
+    "sha256": "26fc733ee8ac2e739028544fdf856d81354fd3ea01b926ea6c07d4b03303cfea",
+    "sha256_ohne_abrufzeit": "1483405438dcc4cd809ca85c05c0d72d4b9c7ffcfe48d34b8c1bcc164b3cbac6"
+  },
+  "no2-2025.json": {
+    "url": "https://luftdaten.umweltbundesamt.de/api/air-data/v4/annualbalances/json?component=5&scope=2&year=2025&lang=de",
+    "abgerufen": "2026-12-31T21:56:33+00:00",
+    "eintraege": 564,
+    "sha256": "6555f06f47bec5e68e3036064a03964518118f9ed24fd0b31eaf8e082666a511",
+    "sha256_ohne_abrufzeit": "99026888fc413e37e063e5825523f1592fdf96c815b45b9a83447dd9507b8249"
+  }
+}

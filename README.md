@@ -5,58 +5,75 @@ deutschen Messstellen.
 
 **Story:** https://lukaskreibig.dev/de/datenjournalismus/luft-vor-der-haustuer/
 **Quelle:** [Luftdaten-API des Umweltbundesamts](https://luftqualitaet.api.bund.dev/), offen und ohne Schlüssel
-**Stand der Daten:** August 2026
+**Stand der Daten:** 31. Dezember 2026, API v4 (genaue Abrufzeit und Prüfsumme je Datei: `data/raw/manifest.json`)
 
 ---
 
 ## Reproduzieren
 
 ```bash
-python3 fetch.py      # lädt die Rohdaten nach data/raw/ (nur Standardbibliothek)
-python3 analyse.py    # schreibt die drei CSVs nach output/ und gibt alle Story-Zahlen aus
+python3 analyse.py    # rechnet auf den beiliegenden Rohdaten, ohne Netz
 ```
 
-`analyse.py` druckt am Ende genau die Zahlen, die im Text stehen. Wer die Story
-gegenlesen will, muss nichts nachrechnen — nur das Skript laufen lassen und
-vergleichen.
+`analyse.py` schreibt die drei CSVs nach `output/` und druckt am Ende genau die Zahlen,
+die im Text stehen. Wer die Story gegenlesen will, muss nichts nachrechnen, nur das
+Skript laufen lassen und vergleichen.
+
+```bash
+python3 fetch.py                        # lädt die Rohdaten neu und zeigt jede Abweichung an
+python3 -m unittest discover tests      # prüft den Abruf, ohne die echte API
+```
+
+Ein Neuabruf kann abweichen, weil das Umweltbundesamt Werte nachträgt. `fetch.py`
+wiederholt fehlgeschlagene Anfragen und ersetzt die Rohdaten nur, wenn alle Antworten
+vollständig sind.
 
 ---
 
 ## Der Fallstrick in dieser Quelle
 
-Die API bietet zwei Endpunkte mit Stationsstammdaten. Wer den bequemeren nimmt,
-bekommt ein systematisch verzerrtes Ergebnis.
+Der Endpunkt `/meta` liefert je nach Parameter `use` verschiedene Messstellen. Wer die
+Jahresmittel mit den Stammdaten für Stundenwerte verbindet, bekommt ein systematisch
+verzerrtes Ergebnis.
 
-| Endpunkt | Messstellen mit NO₂-Wert 2025 |
+| Abfrage (v4) | Messstellen mit NO₂-Jahreswert 2025 |
 |---|---|
-| `/v3/meta/json?use=measure` | 405 |
-| `/v3/stations/json` | **563** |
+| `/meta/json?use=measure`, Zeitraum 2025 | 401 |
+| `/meta/json?use=annualbalance` | **564** |
+| `/stations/json` | **564** |
 
-Die 158 Messstellen, die in `/meta` fehlen, sind **keine Zufallsstichprobe**:
+Die 163 Messstellen, die bei `use=measure` fehlen, sind keine Zufallsstichprobe:
 
-|  | in `/meta` | fehlend |
+|  | in `use=measure` | fehlend |
 |---|---|---|
 | Anteil verkehrsnah | 32 % | **92 %** |
-| Mittelwert NO₂ 2025 | 15,3 µg/m³ | **25,7 µg/m³** |
-| über dem 2030er-Grenzwert | 97 | **140** |
+| Mittelwert NO₂ 2025 | 15,2 µg/m³ | **25,6 µg/m³** |
+| über dem Grenzwert ab 2030 | 93 | **144** |
 
-Eine Auswertung auf `/meta` **unterschlägt 140 der 237 Messstellen**, die den ab
-2030 geltenden Grenzwert reißen, und halbiert die Ausgangslage von 2016
-(68 statt 145 Überschreitungen). Die betroffenen Stationen sind nicht etwa
-stillgelegt — darunter ist zum Beispiel *Berlin Leipziger Straße 32*, eine aktive
-verkehrsnahe Messstelle in der Innenstadt.
+**Der Grund:** Es sind Messstellen ohne Stundenwerte. Keine einzige der 163 hat am 12. und
+13. Februar 2025 einen Stundenwert, von 15 zufällig gewählten enthaltenen Messstellen hatten in der
+Stichprobe alle welche. Neben den automatischen Stationen gibt es Messungen mit nichtautomatischen
+Verfahren, die erst in den [geprüften Jahresdaten](https://www.umweltbundesamt.de/system/files/medien/358/dokumente/luftqualitaet2024_endgueltige_auswertung.pdf)
+dazukommen (Abschnitt 2.3.2). Stillgelegt sind die wenigsten: Nur 4 der 163 haben ein Enddatum. Ein
+Beispiel für eine laufende Messstelle ist *Berlin Leipziger Straße 32*.
 
-**Diese Auswertung nutzt deshalb durchgängig `/stations`.** `analyse.py` gibt den
-Vergleich am Ende jedes Laufs mit aus, damit der Effekt nachprüfbar bleibt.
+Ohne sie fehlten 144 der 237 Messstellen, die 2025 über dem Grenzwert ab 2030 lagen, und von
+145 Überschreitungen im Jahr 2016 blieben 57. Diese Auswertung nutzt deshalb `/stations`.
+`analyse.py` gibt den Vergleich bei jedem Lauf mit aus.
+
+**Korrektur vom 31. Dezember 2026:** Bis dahin stand hier, `/meta` unterschlage diese Messstellen
+grundsätzlich. Das war zu weit gefasst. Es gilt für `use=measure`, nicht für `use=annualbalance`. Die
+damaligen Zahlen (405 von 563, API v3 ohne Zeitraum) lassen sich mit `data/archiv-v3/` nachvollziehen.
+An den Ergebnissen der Auswertung ändert das nichts.
 
 ---
 
 ## Methode
 
-- **Größe:** Stickstoffdioxid (NO₂), Jahresmittel, gebildet aus Ein-Stunden-Mittelwerten
-  (`component=5`, `scope=2`). Zeitraum 2016 bis 2025 — weiter zurück reicht die API nicht.
+- **Größe:** Stickstoffdioxid (NO₂), Jahresmittel, wie die API sie ausgibt
+  (`component=5`, `scope=2`), einschließlich der Messstellen ohne Stundenwerte. Zeitraum 2016 bis 2025 — weiter zurück reicht die API nicht.
 - **Grundgesamtheit:** alle Messstellen mit gültigem Jahresmittel. Die Zahl schwankt
-  von Jahr zu Jahr (519 im Jahr 2016, 563 im Jahr 2025), weil Messstellen in Betrieb
+  von Jahr zu Jahr (519 im Jahr 2016, 564 im Jahr 2025), weil Messstellen in Betrieb
   gehen, verlegt werden oder ausfallen. Zählungen sind deshalb immer mit dem
   Nenner des jeweiligen Jahres zu lesen.
 - **Standorttypen:** verkehrsnah, Hintergrund, industrienah. Verkehrsnahe Messstellen
@@ -66,7 +83,9 @@ Vergleich am Ende jedes Laufs mit aus, damit der Effekt nachprüfbar bleibt.
   Zwischen einer verkehrsnahen Station und einer Seitenstraße wenige hundert Meter
   weiter liegen oft mehrere Mikrogramm.
 - **Vorläufigkeit:** Die Werte des jüngsten Berichtsjahres können sich noch ändern.
-  Endgültig geprüfte Daten veröffentlicht das UBA im Juni des Folgejahres.
+  Endgültige Daten gibt es laut UBA ab Mitte des Folgejahres
+  ([Luftqualität 2025, vorläufige Auswertung](https://www.umweltbundesamt.de/system/files/document/260210_UBA_HGP_Luftqualitaet_2025_barrierefrei.pdf), Abschnitt 2).
+  Einzelne Messstellen kommen auch danach noch dazu.
 
 ## Schwellenwerte
 
@@ -79,15 +98,17 @@ Vergleich am Ende jedes Laufs mit aus, damit der Effekt nachprüfbar bleibt.
 ## Verzeichnisse
 
 ```
-fetch.py          Abruf der Rohdaten
+fetch.py          Abruf der Rohdaten (API v4)
 analyse.py        Auswertung und CSV-Export
-data/raw/         unveränderte API-Antworten
+tests/            Tests für den Abruf
+data/raw/         unveränderte API-Antworten, manifest.json mit Abrufzeit und Prüfsumme
+data/archiv-v3/   Antworten der alten API v3 vom 31. Dezember 2026
 output/           die drei CSVs, aus denen die Grafiken entstehen
 ```
 
-`data/raw/uba-meta.json` ist die Antwort des `/meta`-Endpunkts. Sie wird für die
-Auswertung nicht gebraucht und liegt nur bei, damit der oben beschriebene
-Vergleich nachvollziehbar bleibt.
+Das Umweltbundesamt schaltet die API v3 am 1. Februar 2027 ab. Vor dem Umstieg wurden alle
+Jahresmittel von 2016 bis 2025 und alle 2.407 Stationsdatensätze aus v3 und v4 verglichen: keine
+Abweichung. `data/archiv-v3/meta-measure-2026-08.json` ist die Antwort vom August 2026.
 
 ---
 
